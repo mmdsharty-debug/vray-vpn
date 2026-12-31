@@ -1,5 +1,7 @@
 # Vray VPN
 
+کانال تلگرام: **[@Vrayapp](https://t.me/Vrayapp)**
+
 اپلیکیشن VPN هوشمند برای اندروید و ویندوز، مبتنی بر هسته Xray-core. اتصال با یک لمس، انتخاب خودکار سریع‌ترین سرور، حالت‌های هوشمند، منطقه‌ای و دستی و تونل تفکیکی.
 
 Smart VPN app for Android and Windows, powered by Xray-core. One-tap connection, automatic fastest-server selection, smart, regional and manual modes, and split tunneling.
