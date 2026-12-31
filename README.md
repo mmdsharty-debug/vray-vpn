@@ -4,6 +4,18 @@
 
 Smart VPN app for Android and Windows, powered by Xray-core. One-tap connection, automatic fastest-server selection, smart, regional and manual modes, and split tunneling.
 
+> ## 📢 کانال تلگرام Vray VPN
+>
+> ### [@Vrayapp](https://t.me/Vrayapp)
+>
+> برای دریافت نسخه‌های جدید، اطلاع‌رسانی سرورها و اخبار پروژه در کانال تلگرام عضو شوید: **[@Vrayapp](https://t.me/Vrayapp)**
+>
+> ## 📢 Vray VPN Telegram channel
+>
+> ### [@Vrayapp](https://t.me/Vrayapp)
+>
+> Join the Telegram channel for new versions, server announcements and project news: **[@Vrayapp](https://t.me/Vrayapp)**
+
 ## دانلود / Download
 
 دانلودها فقط از بخش Releases همین مخزن انجام می‌شود.
@@ -20,6 +32,20 @@ Downloads are available only from the Releases section of this repository.
 > سورس و ریلیز عمومی اندروید فقط نسخه **1.9.98** است. نسخه‌های جدیدتر اندروید در این مخزن عمومی منتشر نمی‌شوند.
 >
 > The public Android source and release are version **1.9.98** only. Newer Android versions are not published in this public repository.
+
+## 📢 تلگرام / Telegram
+
+### آیدی کانال تلگرام: [@Vrayapp](https://t.me/Vrayapp)
+
+نسخه‌های جدید، اطلاعیه‌های سرور و اخبار Vray VPN در کانال تلگرام منتشر می‌شود.
+
+**[@Vrayapp](https://t.me/Vrayapp)**
+
+### Telegram channel: [@Vrayapp](https://t.me/Vrayapp)
+
+New versions, server announcements and Vray VPN news are published on the Telegram channel.
+
+**[@Vrayapp](https://t.me/Vrayapp)**
 
 ## امکانات / Features
 
@@ -98,6 +124,20 @@ Outputs are placed in `out/releases/` and `out/package/`. Full build and test de
 
 The Android 1.9.98 source is in the `android/` folder of this repository and in `VrayVPN-1.9.98-source.zip` in the Android release. The official signing key is not in the public source, so a build you compile yourself will be signed with your own key and will not upgrade over the official build.
 
+## 📢 تلگرام / Telegram
+
+### آیدی کانال تلگرام: [@Vrayapp](https://t.me/Vrayapp)
+
+نسخه‌های جدید، اطلاعیه‌های سرور و اخبار Vray VPN در کانال تلگرام منتشر می‌شود.
+
+**[@Vrayapp](https://t.me/Vrayapp)**
+
+### Telegram channel: [@Vrayapp](https://t.me/Vrayapp)
+
+New versions, server announcements and Vray VPN news are published on the Telegram channel.
+
+**[@Vrayapp](https://t.me/Vrayapp)**
+
 ## حریم خصوصی / Privacy
 
 - برنامه برای اتصال به سرورهای VPN نیاز دارد و ترافیک شما از سرور انتخاب‌شده عبور می‌کند.
@@ -121,3 +161,12 @@ The Android 1.9.98 source is in the `android/` folder of this repository and in 
 مجوزها و اطلاعیه‌های اجزای شخص ثالث در پوشه [`windows/notices/`](windows/notices/) قرار دارند. هسته Xray-core و سایر اجزا تحت مجوزهای خودشان منتشر می‌شوند.
 
 Third-party licenses and notices are in [`windows/notices/`](windows/notices/). Xray-core and other components are distributed under their own licenses.
+---
+
+## 📢 [@Vrayapp](https://t.me/Vrayapp) — کانال تلگرام Vray VPN
+
+برای نسخه‌های جدید و اطلاع‌رسانی‌ها: **[@Vrayapp](https://t.me/Vrayapp)**
+
+## 📢 [@Vrayapp](https://t.me/Vrayapp) — Vray VPN Telegram channel
+
+For new versions and announcements: **[@Vrayapp](https://t.me/Vrayapp)**
