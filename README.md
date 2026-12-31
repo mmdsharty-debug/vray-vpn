@@ -33,13 +33,13 @@ Downloads are available only from the Releases section of this repository.
 
 ## ساختار مخزن / Repository layout
 
+- `android/` — سورس اندروید 1.9.98، بدون کلید و بدون سورس پنل
 - `windows/` — سورس کلاینت ویندوز 2.0، بدون کلید و بدون سورس پنل
 - `configs.enc` — فهرست رمزگذاری‌شده سرورها که برنامه آن را دریافت می‌کند
-- سورس اندروید 1.9.98 به‌صورت فایل زیپ در ریلیز اندروید قرار دارد
 
+- `android/` — Android 1.9.98 source, with no keys and no panel source
 - `windows/` — Windows 2.0 client source, with no keys and no panel source
 - `configs.enc` — encrypted server list fetched by the app
-- Android 1.9.98 source is provided as a zip in the Android release
 
 سورس پنل مدیریت و هیچ کلید امضا، کلید خصوصی یا توکنی در این مخزن عمومی وجود ندارد.
 
@@ -94,9 +94,9 @@ Outputs are placed in `out/releases/` and `out/package/`. Full build and test de
 
 ### اندروید / Android
 
-سورس اندروید 1.9.98 در فایل `VrayVPN-1.9.98-source.zip` در ریلیز اندروید قرار دارد. کلید امضای نسخه رسمی در سورس عمومی نیست، بنابراین نسخه‌ای که خودتان بسازید با کلید خودتان امضا می‌شود و روی نسخه رسمی به‌صورت ارتقا نصب نمی‌شود.
+سورس اندروید 1.9.98 در پوشه `android/` همین مخزن و همچنین در فایل `VrayVPN-1.9.98-source.zip` در ریلیز اندروید قرار دارد. کلید امضای نسخه رسمی در سورس عمومی نیست، بنابراین نسخه‌ای که خودتان بسازید با کلید خودتان امضا می‌شود و روی نسخه رسمی به‌صورت ارتقا نصب نمی‌شود.
 
-The Android 1.9.98 source is in `VrayVPN-1.9.98-source.zip` in the Android release. The official signing key is not in the public source, so a build you compile yourself will be signed with your own key and will not upgrade over the official build.
+The Android 1.9.98 source is in the `android/` folder of this repository and in `VrayVPN-1.9.98-source.zip` in the Android release. The official signing key is not in the public source, so a build you compile yourself will be signed with your own key and will not upgrade over the official build.
 
 ## حریم خصوصی / Privacy
 
