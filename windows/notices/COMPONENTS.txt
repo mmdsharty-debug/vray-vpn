@@ -1,0 +1,10 @@
+VrayVPN Windows 1.9.99
+The application uses the supplied VrayVPN artwork, flags, Vazirmatn fonts and desktop converter rewritten in Rust.
+Desktop integration uses Go, Wails and WebView2. The Go module versions are recorded in go.mod.
+Separate programs and their upstream source releases
+Xray-core v26.11.9 and Wintun from https://github.com/XTLS/Xray-core/releases/tag/v26.11.9
+sing-box v1.14.9 https://github.com/SagerNet/sing-box/tree/v1.14.9
+Usque v5.0.0 https://github.com/Diniboy1123/usque/tree/v5.0.0
+Rust converter and its dependency licenses are listed in Rust-dependencies.txt.
+Lucide icons 0.545.0 https://lucide.dev
+The release does not contain a Windows code signing certificate, a panel key or a pre-registered WARP identity.

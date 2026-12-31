@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Connecting comet ring: a ring whose sweep gradient fades from
+     transparent to solid white — rotated 360°/1.05s it reads as a
+     comet chasing its tail around the power button (from the v5
+     HTML's conic-gradient ring). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="ring" android:innerRadiusRatio="3.1" android:thickness="4dp" android:useLevel="false">
+    <gradient android:type="sweep" android:startColor="#00FFFFFF" android:centerColor="#33FFFFFF" android:endColor="#FFFFFFFF" />
+</shape>

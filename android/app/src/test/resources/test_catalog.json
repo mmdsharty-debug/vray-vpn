@@ -1,0 +1,1 @@
+{"configs": [{"country_code": "DE", "id": "d8e8abdf-8ad1-4ccf-9342-62642efabe99", "input_type": "uri", "is_active": true, "isp_tags": ["mci", "mtn", "tci"], "modes": "music", "name": "Gateway", "peer_group_id": null, "peer_group_name": null, "peer_order": null, "priority": 10, "protocol": "socks", "raw_content": "socks://localhost:7890", "smart_ok": true}]}

@@ -1,0 +1,9 @@
+.assets/
+out*/
+__pycache__/
+test-engine/
+*.test
+*.exe
+*.dat
+
+converter/target/

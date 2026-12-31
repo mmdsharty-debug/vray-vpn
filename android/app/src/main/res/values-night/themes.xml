@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.VrayVpn" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">@font/vazirmatn</item>
+        <item name="android:windowBackground">@drawable/bg_root</item>
+        <!-- Matches the night root surface (bg_root #180918): seamless
+             status bar above the Advanced screen in night mode. -->
+        <item name="android:statusBarColor">#180918</item>
+        <item name="android:navigationBarColor">#180918</item>
+        <item name="android:colorAccent">@color/orange_2</item>
+    </style>
+</resources>

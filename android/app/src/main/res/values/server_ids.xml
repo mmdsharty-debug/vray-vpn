@@ -1,0 +1,5 @@
+<resources>
+    <item type="id" name="favoriteServer" />
+    <item type="id" name="pinServer" />
+    <item type="id" name="quickHopServer" />
+</resources>

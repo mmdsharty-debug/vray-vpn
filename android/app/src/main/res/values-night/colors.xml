@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Night palette (1.9.20): deep-plum surfaces, soft light ink.
+         Only the surface/text roles flip; brand orange stays. -->
+    <color name="ink">#F6E7EF</color>
+    <color name="ink_muted">#C39BB2</color>
+    <color name="card_bg">#2E0B22</color>
+    <color name="line_light">#55203F</color>
+</resources>

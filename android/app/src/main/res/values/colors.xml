@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Logo palette: deep plum + orange gradient on cream -->
+    <color name="plum_900">#22081A</color>
+    <color name="plum_800">#2E0B22</color>
+    <color name="plum_700">#3D0F2E</color>
+    <color name="plum_600">#571740</color>
+    <color name="plum_line">#55203F</color>
+    <color name="orange">#E65100</color>
+    <color name="orange_2">#FF6D00</color>
+    <color name="orange_3">#FF8A3C</color>
+    <color name="cream">#FBF3E4</color>
+    <color name="muted">#C9A7BD</color>
+    <color name="ok">#3DDC84</color>
+    <color name="bad">#FF6B6B</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="ink">#3D0F2E</color>
+    <color name="ink_muted">#7A5369</color>
+    <color name="line_light">#FFD9BE</color>
+    <color name="peach">#FFE0CC</color>
+</resources>

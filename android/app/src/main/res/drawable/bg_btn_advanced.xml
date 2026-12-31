@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Full-width "Advanced — core" entry. Glass update: deep-plum
+     brand gradient with a translucent white rim (day), 20dp
+     radius to match the cards. The three-state selector order
+     (disabled / pressed / rest) is unchanged. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:state_enabled="false">
+        <shape android:shape="rectangle">
+            <corners android:radius="20dp" />
+            <solid android:color="#7A5369" />
+            <stroke android:width="1dp" android:color="#CCFFD9BE" />
+        </shape>
+    </item>
+
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="20dp" />
+            <gradient android:type="linear" android:angle="315"
+                android:startColor="#FF6D00" android:centerColor="#E65100" android:endColor="#D84315" />
+            <stroke android:width="1dp" android:color="#80FFFFFF" />
+        </shape>
+    </item>
+
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="20dp" />
+            <gradient
+                android:type="linear"
+                android:angle="315"
+                android:startColor="#571740"
+                android:centerColor="#3D0F2E"
+                android:endColor="#22081A" />
+            <stroke android:width="1dp" android:color="#59FFFFFF" />
+        </shape>
+    </item>
+
+</selector>

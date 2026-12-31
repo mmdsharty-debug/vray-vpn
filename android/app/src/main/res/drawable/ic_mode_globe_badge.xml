@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Frosted icon badge (day): 3-layer soft warm drop shadow, blush-cream
+     frosted fill, inner white bevel, and crisp warm rim. Visible square is
+     36dp at 40dp bounds and 44dp at 48dp bounds; icon stays centred at
+     24dp and 32dp respectively through animateModeChipSizes(). -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Soft warm drop shadow (3 layers) -->
+    <item android:left="0dp" android:top="2dp" android:right="0dp" android:bottom="0dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="270"
+                android:startColor="#008A543D"
+                android:endColor="#128A543D" />
+            <corners android:radius="13dp" />
+        </shape>
+    </item>
+    <item android:left="1dp" android:top="2dp" android:right="1dp" android:bottom="1dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="270"
+                android:startColor="#068A543D"
+                android:endColor="#1A8A543D" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+    <item android:left="1dp" android:top="1dp" android:right="1dp" android:bottom="2dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="270"
+                android:startColor="#0A8A543D"
+                android:endColor="#248A543D" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+
+    <!-- Frosted blush-cream square fill -->
+    <item android:left="2dp" android:top="0dp" android:right="2dp" android:bottom="4dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="315"
+                android:centerX="0.48"
+                android:startColor="#D9FFF4EC"
+                android:centerColor="#D9FCE6DA"
+                android:endColor="#D9F7D7C7" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+
+    <!-- Inner white glass bevel and top specular sheen -->
+    <item android:left="3dp" android:top="1dp" android:right="3dp" android:bottom="5dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="270"
+                android:centerY="0.42"
+                android:startColor="#66FFFFFF"
+                android:centerColor="#0DFFFFFF"
+                android:endColor="#00FFFFFF" />
+            <corners android:radius="11dp" />
+            <stroke android:width="1dp" android:color="#CCFFFFFF" />
+        </shape>
+    </item>
+
+    <!-- Crisp warm outer rim -->
+    <item android:left="2dp" android:top="0dp" android:right="2dp" android:bottom="4dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="12dp" />
+            <stroke android:width="1dp" android:color="#73BA8C74" />
+        </shape>
+    </item>
+
+    <!-- Icon centred inside the 2/0/2/4dp square (6dp padding on all sides) -->
+    <item
+        android:drawable="@drawable/ic_mode_globe"
+        android:left="8dp"
+        android:top="6dp"
+        android:right="8dp"
+        android:bottom="10dp" />
+</layer-list>

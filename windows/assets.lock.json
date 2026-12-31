@@ -1,0 +1,14 @@
+{
+  "sing-box-1.14.9-windows-amd64.zip": {
+    "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-windows-amd64.zip",
+    "sha256": "51fe912f6b357aca1863a747e9e521603c922fdc1557eecbef5f1271186c76f1"
+  },
+  "Xray-windows-64.zip": {
+    "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-windows-64.zip",
+    "sha256": "1262522266337b824f07beb8e1375786b437683b3890105469088f8e17e0a69d"
+  },
+  "usque_5.0.0_windows_amd64.zip": {
+    "url": "https://github.com/Diniboy1123/usque/releases/download/v5.0.0/usque_5.0.0_windows_amd64.zip",
+    "sha256": "0d0f9d9083386a3e73922839d9ade8bcdd1347d12534a5b944e1850865484dd3"
+  }
+}

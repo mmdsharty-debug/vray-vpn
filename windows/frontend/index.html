@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>VrayVPN</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="icons.js"></script><script defer src="app.js"></script>
+<script defer src="panel.js"></script><script defer src="more.js"></script>
+</head>
+<body>
+<aside>
+ <div class="brand" dir="ltr"><img src="flags/logo_header.png" alt=""><b>Vray<span>VPN</span></b></div>
+ <nav id="nav"></nav>
+ <div class="spacer"></div>
+ <div class="side-mode"><small>حالت شبکه</small><button data-action="network" id="network"></button></div>
+ <div class="version"><span>نسخهٔ ویندوز</span><bdi>1.9.99 • R7</bdi></div>
+</aside>
+<main>
+<header><h1 id="title">اتصال</h1><div class="spacer"></div><button id="theme" class="icon" data-action="theme"></button>
+<button class="border" data-action="sync" id="sync"></button>
+<button class="primary" data-action="add" id="add"></button></header>
+<section id="view"></section>
+</main>
+<dialog id="campaign" aria-label="تبلیغ"></dialog><dialog id="modal"></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>

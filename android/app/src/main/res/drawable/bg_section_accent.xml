@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Accent bar before each section title (redesign, shared day/night):
+     a slim vertical orange bar that gives the body sections a clear
+     reading rhythm without adding text. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="2dp" />
+    <gradient
+        android:type="linear"
+        android:angle="270"
+        android:startColor="#FF7D1A"
+        android:endColor="#E65100" />
+</shape>

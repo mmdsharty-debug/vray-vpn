@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <!-- True translucent glass for hero overlays (night): the same
+         white-wash family over the deep-plum header gradient. -->
+    <corners android:radius="24dp" />
+    <gradient android:type="linear" android:angle="315" android:startColor="#4DFFFFFF" android:centerColor="#2BFFFFFF" android:endColor="#17FFFFFF" />
+    <stroke android:width="1dp" android:color="#73FFFFFF" />
+</shape>
