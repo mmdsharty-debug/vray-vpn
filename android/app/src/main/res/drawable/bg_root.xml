@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <!-- Cream brand surface (day), with a very subtle vertical
+         falloff so the white glass cards gain depth while the
+         surface stays unmistakably brand cream. Night variant
+         lives in drawable-night. -->
+    <gradient android:type="linear" android:angle="270" android:startColor="#FDF8EE" android:centerColor="#FBF3E4" android:endColor="#F6E7D1" />
+</shape>

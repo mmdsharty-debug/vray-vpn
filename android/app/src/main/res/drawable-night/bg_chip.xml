@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- تم شب — فایل تم دیگر همین ساختار را با رنگ‌های آن تم دارد -->
+  <!-- سایه: اندروید سایهٔ نرم آماده ندارد؛ معادل تقریبی روی ویو: android:elevation="8dp" -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+  <item android:state_selected="true"><shape android:shape="rectangle"><gradient android:type="linear" android:angle="90" android:startColor="#FFE65100" android:centerColor="#FFFF8A3C" android:endColor="#FFE65100"/><corners android:radius="99dp"/><stroke android:width="0.5dp" android:color="#5922081A"/></shape></item>
+  <item><shape android:shape="rectangle"><gradient android:type="linear" android:angle="315" android:startColor="#D12E0B22" android:centerColor="#D12E0B22" android:endColor="#D13D0F2E"/><corners android:radius="99dp"/><stroke android:width="1.5dp" android:color="#4DFFFFFF"/></shape></item>
+</selector>

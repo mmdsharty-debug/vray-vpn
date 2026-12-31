@@ -1,0 +1,476 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_root"
+    android:fillViewport="true"
+    android:layoutDirection="rtl"
+    android:overScrollMode="never">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- ===== Hero: glass layers over the brand gradient ===== -->
+        <FrameLayout
+            android:id="@+id/heroContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_header"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:elevation="10dp"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingTop="16dp"
+            android:paddingBottom="26dp">
+
+
+            <!-- Decorative glow orbs over the hero gradient. They are
+                 non-interactive background layers only: no IDs,
+                 never referenced from Kotlin. -->
+            <View
+                android:layout_width="190dp"
+                android:layout_height="190dp"
+                android:layout_gravity="top|end"
+                android:background="@drawable/bg_hero_orb_soft"
+                android:clickable="false"
+                android:focusable="false" />
+
+            <View
+                android:layout_width="220dp"
+                android:layout_height="220dp"
+                android:layout_gravity="bottom|start"
+                android:background="@drawable/bg_hero_orb_warm"
+                android:clickable="false"
+                android:focusable="false" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:contentDescription="Vray VPN"
+                    android:src="@drawable/logo_header" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layoutDirection="ltr"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Vray "
+                            android:textColor="#FFFFFF"
+                            android:textSize="22sp"
+                            android:textStyle="bold" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="VPN"
+                            android:textColor="@color/ink"
+                            android:textSize="22sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="اتصال هوشمند Xray"
+                        android:textColor="@color/peach"
+                        android:textSize="11sp" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_weight="1" />
+
+                <com.vray.vpn.ui.DayNightToggleView
+                    android:id="@+id/dayNightToggle"
+                    android:layout_width="92dp"
+                    android:layout_height="42dp"
+                    android:contentDescription="Day mode" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="18dp"
+                android:background="@drawable/bg_pill"
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp"
+                android:text="● قطع — آماده اتصال"
+                android:textColor="@color/peach"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <!-- Connection module: one translucent glass plate over
+                 the hero gradient and orbs. The existing powerWrap,
+                 halo/comet rings and power labels below move inside
+                 it unchanged: same IDs, geometry and animations. -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:background="@drawable/bg_card_glass"
+                android:clipChildren="false"
+                android:orientation="vertical"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:paddingTop="22dp"
+                android:paddingBottom="18dp">
+            <FrameLayout
+                android:id="@+id/powerWrap"
+                android:layout_width="214dp"
+                android:layout_height="214dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="0dp"
+                android:clipChildren="false"
+                android:clipToPadding="false">
+
+
+                <!-- Halo ring (owner's v5 animation): an expanding
+                     fading white ring, pulsed while CONNECTED and
+                     burst once on the connect moment; a second one
+                     offset by half a cycle. Pure alpha+scale. -->
+                <View
+                    android:id="@+id/haloRing"
+                    android:layout_width="176dp"
+                    android:layout_height="176dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/bg_halo_ring"
+                    android:visibility="gone" />
+
+                <View
+                    android:id="@+id/haloRing2"
+                    android:layout_width="176dp"
+                    android:layout_height="176dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/bg_halo_ring"
+                    android:visibility="gone" />
+
+                <!-- Comet ring shown while CONNECTING: rotating
+                     gradient arc around the button. -->
+                <View
+                    android:id="@+id/cometRing"
+                    android:layout_width="214dp"
+                    android:layout_height="214dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/bg_comet_ring"
+                    android:visibility="gone" />
+
+                <FrameLayout
+                    android:id="@+id/powerBtn"
+                    android:layout_width="176dp"
+                    android:layout_height="176dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/bg_power_off"
+                    android:clickable="true"
+                    android:elevation="16dp"
+                    android:focusable="true">
+
+                    <ImageView
+                        android:id="@+id/powerIcon"
+                        android:layout_width="66dp"
+                        android:layout_height="66dp"
+                        android:layout_gravity="center"
+                        android:contentDescription="اتصال"
+                        android:src="@drawable/ic_power_orange" />
+                </FrameLayout>
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/tvPowerLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="14dp"
+                android:text="برای اتصال بزنید"
+                android:textColor="@color/ink"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvPowerSub"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="4dp"
+                android:gravity="center_horizontal"
+                android:text="حالت هوشمند — سریع‌ترین سرور خودکار انتخاب می‌شود"
+                android:textColor="@color/ink"
+                android:textSize="12sp" />
+            </LinearLayout>
+            </LinearLayout>
+
+
+        </FrameLayout>
+
+        <!-- ===== Body: clean cream zone ===== -->
+        <LinearLayout
+            android:id="@+id/bodyContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+
+            <!-- The operator (ISP) section lives in Advanced settings
+                 since 1.5.1 (still disabled there). -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <View
+                    android:layout_width="4dp"
+                    android:layout_height="16dp"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_section_accent" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="حالت اتصال"
+                    android:textColor="@color/ink"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Segmented mode track: the orange selection is a
+                 separate pill view that SLIDES to the tapped chip
+                 (owner feedback on 1.9.7: the orange must travel
+                 inside the bar). Chips themselves stay transparent.
+                 Glass surface only: @drawable/bg_mode_track is now the
+                 frosted panel; track padding (5dp), the pill placeholder
+                 and modeRow below are unchanged. -->
+            <FrameLayout
+                android:id="@+id/modeTrack"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_mode_track"
+                android:clipToPadding="false"
+                android:padding="5dp">
+
+
+                <!-- The pill is positioned by FrameLayout margins
+                     computed from the selected chip's measured
+                     rectangle, minus this track's 5dp padding
+                     (GPT fix, 1.9.12). Placeholder size is 0: the
+                     real bounds are applied after first layout. -->
+                <View
+                    android:id="@+id/modePill"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_gravity="top|left"
+                    tools:ignore="RtlHardcoded"
+                    android:background="@drawable/bg_mode_pill"
+                    android:visibility="invisible" />
+
+                <LinearLayout
+                    android:id="@+id/modeRow"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:elevation="15dp"
+                    android:outlineProvider="none" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/tvModeHint"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="9dp"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp"
+                android:text=""
+                android:textColor="@color/ink_muted"
+                android:textSize="11sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="21dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tvListTitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="6dp"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="سریع‌ترین سرور"
+                    android:textColor="@color/ink"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/btnUpdateServers"
+                    android:layout_marginEnd="8dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="42dp"
+                    android:background="@drawable/bg_btn_update_glass"
+                    android:backgroundTint="@null"
+                    android:elevation="0dp"
+                    android:fontFamily="@font/vazirmatn"
+                    android:gravity="center"
+                    android:minHeight="0dp"
+                    android:minWidth="0dp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:stateListAnimator="@null"
+                    android:text="آپدیت سرورها"
+                    android:textAllCaps="false"
+                    android:textColor="@color/ink"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/btnPingTest"
+                    android:layout_width="wrap_content"
+                    android:layout_height="42dp"
+                    android:background="@drawable/bg_btn_ping_gradient"
+                    android:backgroundTint="@null"
+                    android:elevation="0dp"
+                    android:fontFamily="@font/vazirmatn"
+                    android:gravity="center"
+                    android:minHeight="0dp"
+                    android:minWidth="0dp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:stateListAnimator="@null"
+                    android:text="تست پینگ"
+                    android:textAllCaps="false"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvListStatus"
+                android:textAlignment="textStart"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:paddingStart="2dp"
+                android:paddingEnd="2dp"
+                android:text=""
+                android:textColor="@color/ink_muted"
+                android:textSize="11sp" />
+
+            <LinearLayout
+                android:id="@+id/modeList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="11dp"
+                android:orientation="vertical" />
+
+            <Button
+                android:id="@+id/btnAdvanced"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginTop="22dp"
+                android:background="@drawable/bg_btn_advanced"
+                android:backgroundTint="@null"
+                android:elevation="0dp"
+                android:fontFamily="@font/vazirmatn"
+                android:gravity="center"
+                android:minHeight="0dp"
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+                android:stateListAnimator="@null"
+                android:text="⚙ تنظیمات پیشرفته — هسته"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <!-- Telegram channel button + panel-managed promo buttons
+                 share a centered wrapping flow container. Promo buttons
+                 are injected dynamically after btnTelegram from the ads
+                 payload so btnTelegram stays identical when none exist. -->
+            <com.vray.vpn.ui.PromoFlowLayout
+                android:id="@+id/promoButtonsContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp">
+
+            <!-- Telegram channel button: compact, hugs its content
+                 (owner feedback: the full-width draft was too long).
+                 layoutDirection is pinned LTR so the plane stays on
+                 the visual left and the handle on the visual right
+                 inside the RTL app. -->
+            <LinearLayout
+                android:id="@+id/btnTelegram"
+                android:layout_width="wrap_content"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_btn_telegram"
+                android:clickable="true"
+                android:contentDescription="Open Telegram channel @Vrayapp"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:layoutDirection="ltr"
+                android:orientation="horizontal"
+                android:paddingLeft="18dp"
+                android:paddingRight="18dp">
+
+                <ImageView
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:contentDescription="@null"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_telegram_plane" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:text="@Vrayapp"
+                    android:textColor="#FFFFFF"
+                    android:textDirection="ltr"
+                    android:textSize="19sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+            </com.vray.vpn.ui.PromoFlowLayout>
+
+            <TextView
+                android:id="@+id/tvVersion"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="18dp"
+                android:text="نسخه"
+                android:textColor="@color/ink_muted"
+                android:textSize="11sp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

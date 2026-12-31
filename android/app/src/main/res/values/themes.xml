@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.VrayVpn" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">@font/vazirmatn</item>
+        <item name="android:windowBackground">@drawable/bg_root</item>
+        <!-- Advanced screen sits on the cream surface in day mode;
+             MainActivity re-sets the status bar to TRANSPARENT for the
+             edge-to-edge hero, so this only colours screens that keep
+             a solid bar (Advanced) — cream + dark icons, not orange. -->
+        <item name="android:statusBarColor">#FBF3E4</item>
+        <!-- Matches the cream day surface (bg_root): the nav bar sits
+             over the page background in edge-to-edge mode. -->
+        <item name="android:navigationBarColor">#FBF3E4</item>
+        <item name="android:colorPrimary">@color/orange_2</item>
+        <item name="android:colorPrimaryDark">@color/orange</item>
+        <item name="android:colorAccent">@color/orange_2</item>
+    </style>
+</resources>

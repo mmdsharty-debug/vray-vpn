@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Unselected mode tile (day): 5-step warm taupe-blush drop shadow,
+     frosted white-to-blush glass gradient, bright inner glass bevel, and
+     subtle warm hairline border. Selected stays transparent for modePill. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#00000000" />
+            <corners android:radius="21dp" />
+        </shape>
+    </item>
+    <item android:state_pressed="true">
+        <layer-list>
+            <!-- Warm taupe-blush feathered drop shadow (5 layers) -->
+            <item android:left="0dp" android:top="2dp" android:right="0dp" android:bottom="0dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:type="linear"
+                        android:angle="270"
+                        android:centerY="0.65"
+                        android:startColor="#007A4A36"
+                        android:centerColor="#067A4A36"
+                        android:endColor="#0A7A4A36" />
+                    <corners android:radius="22dp" />
+                </shape>
+            </item>
+            <item android:left="0dp" android:top="2dp" android:right="0dp" android:bottom="1dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:type="linear"
+                        android:angle="270"
+                        android:centerY="0.65"
+                        android:startColor="#007A4A36"
+                        android:centerColor="#097A4A36"
+                        android:endColor="#0F7A4A36" />
+                    <corners android:radius="21dp" />
+                </shape>
+            </item>
+            <item android:left="1dp" android:top="2dp" android:right="1dp" android:bottom="2dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:type="linear"
+                        android:angle="270"
+                        android:centerY="0.65"
+                        android:startColor="#007A4A36"
+                        android:centerColor="#0C7A4A36"
+                        android:endColor="#137A4A36" />
+                    <corners android:radius="21dp" />
+                </shape>
+            </item>
+            <item android:left="1dp" android:top="1dp" android:right="1dp" android:bottom="3dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:type="linear"
+                        android:angle="270"
+                        android:centerY="0.65"
+                        android:startColor="#007A4A36"
+                        android:centerColor="#107A4A36"
+                        android:endColor="#177A4A36" />
+                    <corners android:radius="21dp" />
+                </shape>
+            </item>
+            <item android:left="1dp" android:top="1dp" android:right="1dp" android:bottom="4dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:type="linear"
+                        android:angle="270"
+                        android:centerY="0.70"
+                        android:startColor="#007A4A36"
+                        android:centerColor="#137A4A36"
+                        android:endColor="#1C7A4A36" />
+                    <corners android:radius="21dp" />
+                </shape>
+            </item>
+
+            <!-- Pressed glass tile fill -->
+            <item android:left="1dp" android:top="0dp" android:right="1dp" android:bottom="5dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:type="linear"
+                        android:angle="315"
+                        android:centerX="0.50"
+                        android:startColor="#FFFFFFFF"
+                        android:centerColor="#FAFCEEE6"
+                        android:endColor="#F5F6DDD0" />
+                    <corners android:radius="21dp" />
+                </shape>
+            </item>
+
+            <!-- Top-left specular sheen -->
+            <item android:left="1dp" android:top="0dp" android:right="1dp" android:bottom="5dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:type="linear"
+                        android:angle="315"
+                        android:centerX="0.38"
+                        android:startColor="#66FFFFFF"
+                        android:centerColor="#0DFFFFFF"
+                        android:endColor="#00FFFFFF" />
+                    <corners android:radius="21dp" />
+                </shape>
+            </item>
+
+            <!-- Bottom glass rim light catch -->
+            <item android:left="1dp" android:top="0dp" android:right="1dp" android:bottom="5dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:type="linear"
+                        android:angle="90"
+                        android:centerY="0.15"
+                        android:startColor="#59FFFFFF"
+                        android:centerColor="#00FFFFFF"
+                        android:endColor="#00000000" />
+                    <corners android:radius="21dp" />
+                </shape>
+            </item>
+
+            <!-- Inner white glass bevel -->
+            <item android:left="2dp" android:top="1dp" android:right="2dp" android:bottom="6dp">
+                <shape android:shape="rectangle">
+                    <corners android:radius="20dp" />
+                    <stroke android:width="1.5dp" android:color="#E6FFFFFF" />
+                </shape>
+            </item>
+
+            <!-- Pressed outer warm hairline border -->
+            <item android:left="1dp" android:top="0dp" android:right="1dp" android:bottom="5dp">
+                <shape android:shape="rectangle">
+                    <corners android:radius="21dp" />
+                    <stroke android:width="1dp" android:color="#80C09A86" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item>
+        <layer-list>
+            <!-- Warm taupe-blush feathered drop shadow (5 layers) -->
+            <item android:left="0dp" android:top="2dp" android:right="0dp" android:bottom="0dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:type="linear"
+                        android:angle="270"
+                        android:centerY="0.65"
+                        android:startColor="#007A4A36"
+                        android:centerColor="#067A4A36"
+                        android:endColor="#0A7A4A36" />
+                    <corners android:radius="22dp" />
+                </shape>
+            </item>
+            <item android:left="0dp" android:top="2dp" android:right="0dp" android:bottom="1dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:type="linear"
+                        android:angle="270"
+                        android:centerY="0.65"
+                        android:startColor="#007A4A36"
+                        android:centerColor="#097A4A36"
+                        android:endColor="#0F7A4A36" />
+                    <corners android:radius="21dp" />
+                </shape>
+            </item>
+            <item android:left="1dp" android:top="2dp" android:right="1dp" android:bottom="2dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:type="linear"
+                        android:angle="270"
+                        android:centerY="0.65"
+                        android:startColor="#007A4A36"
+                        android:centerColor="#0C7A4A36"
+                        android:endColor="#137A4A36" />
+                    <corners android:radius="21dp" />
+                </shape>
+            </item>
+            <item android:left="1dp" android:top="1dp" android:right="1dp" android:bottom="3dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:type="linear"
+                        android:angle="270"
+                        android:centerY="0.65"
+                        android:startColor="#007A4A36"
+                        android:centerColor="#107A4A36"
+                        android:endColor="#177A4A36" />
+                    <corners android:radius="21dp" />
+                </shape>
+            </item>
+            <item android:left="1dp" android:top="1dp" android:right="1dp" android:bottom="4dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:type="linear"
+                        android:angle="270"
+                        android:centerY="0.70"
+                        android:startColor="#007A4A36"
+                        android:centerColor="#137A4A36"
+                        android:endColor="#1C7A4A36" />
+                    <corners android:radius="21dp" />
+                </shape>
+            </item>
+
+            <!-- Resting glass tile fill (bright white top-left to warm blush) -->
+            <item android:left="1dp" android:top="0dp" android:right="1dp" android:bottom="5dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:type="linear"
+                        android:angle="315"
+                        android:centerX="0.50"
+                        android:startColor="#FCFFFFFF"
+                        android:centerColor="#F5FDF2EB"
+                        android:endColor="#F0F7E2D6" />
+                    <corners android:radius="21dp" />
+                </shape>
+            </item>
+
+            <!-- Top-left specular sheen -->
+            <item android:left="1dp" android:top="0dp" android:right="1dp" android:bottom="5dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:type="linear"
+                        android:angle="315"
+                        android:centerX="0.38"
+                        android:startColor="#66FFFFFF"
+                        android:centerColor="#0DFFFFFF"
+                        android:endColor="#00FFFFFF" />
+                    <corners android:radius="21dp" />
+                </shape>
+            </item>
+
+            <!-- Bottom glass rim light catch -->
+            <item android:left="1dp" android:top="0dp" android:right="1dp" android:bottom="5dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:type="linear"
+                        android:angle="90"
+                        android:centerY="0.15"
+                        android:startColor="#59FFFFFF"
+                        android:centerColor="#00FFFFFF"
+                        android:endColor="#00000000" />
+                    <corners android:radius="21dp" />
+                </shape>
+            </item>
+
+            <!-- Inner white glass bevel -->
+            <item android:left="2dp" android:top="1dp" android:right="2dp" android:bottom="6dp">
+                <shape android:shape="rectangle">
+                    <corners android:radius="20dp" />
+                    <stroke android:width="1.5dp" android:color="#E6FFFFFF" />
+                </shape>
+            </item>
+
+            <!-- Outer subtle warm hairline border -->
+            <item android:left="1dp" android:top="0dp" android:right="1dp" android:bottom="5dp">
+                <shape android:shape="rectangle">
+                    <corners android:radius="21dp" />
+                    <stroke android:width="1dp" android:color="#59C09A86" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

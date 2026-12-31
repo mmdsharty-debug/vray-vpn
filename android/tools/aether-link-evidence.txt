@@ -1,0 +1,12 @@
+EVIDENCE: rustc -v invocation for the aether bin crate (line 766 of aether-verbose-link.log)
+line length: 37004 chars
+max-page-size occurrences in rustc argv: [(35957, '16384')]
+NOTE: rustc received -Wl,-z,max-page-size=16384 once (pos ~35957, near end of argv),
+but the linker-wrapper logger (/tmp/aether-link-argv.log, copied here as
+aether-link-argv-evidence.log) shows ZERO max-page-size occurrences in all
+three real cc invocations (libboringtun.so, libquiche.so, aether PIE).
+rustc warning on bare -Wl: E0602 unknown lint `l,_z,max_page_size=16384`.
+Mechanism: rustc parses bare -Wl, as -W + lint name and drops it.
+Fix (D): RUSTFLAGS="-C link-arg=-Wl,-z,max-page-size=16384 -C link-arg=-Wl,-z,common-page-size=16384"
+Verified: -C link-arg is appended at END of cc argv (after -o); both flags survive
+cargo RUSTFLAGS splitting (plural -C link-args loses the 2nd flag via cargo splitting).

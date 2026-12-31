@@ -1,0 +1,1078 @@
+HEAD is now at 66a798b v1.5.0
+info: component rust-std for target aarch64-linux-android is up to date
+info: component rust-std for target armv7-linux-androideabi is up to date
+   Compiling icu_normalizer v2.2.0
+   Compiling ring v0.17.14
+   Compiling regex v1.12.4
+   Compiling cexpr v0.6.0
+   Compiling clang-sys v1.8.1
+   Compiling rustc-hash v2.1.2
+   Compiling strsim v0.11.1
+   Compiling zmij v1.0.21
+   Compiling shlex v1.3.0
+   Compiling untrusted v0.9.0
+   Compiling ident_case v1.0.1
+   Compiling bitflags v2.13.0
+   Compiling darling_core v0.23.0
+   Compiling idna_adapter v1.2.2
+   Compiling http-body v1.0.1
+   Compiling bindgen v0.72.1
+   Compiling fslock v0.2.1
+   Compiling tracing-core v0.1.36
+   Compiling rustls-pki-types v1.14.1
+   Compiling cmake v0.1.58
+   Compiling tracing-attributes v0.1.31
+   Compiling httparse v1.10.1
+   Compiling fs_extra v1.3.0
+   Compiling serde_json v1.0.150
+   Compiling semver v1.0.28
+   Compiling darling_macro v0.23.0
+   Compiling rustc_version v0.4.1
+   Compiling idna v1.1.0
+   Compiling tracing v0.1.44
+   Compiling form_urlencoded v1.2.2
+   Compiling log v0.4.33
+   Compiling try-lock v0.2.5
+   Compiling tower-service v0.3.3
+   Compiling atomic-waker v1.1.2
+   Compiling num-conv v0.2.2
+   Compiling zerocopy v0.8.52
+   Compiling time-core v0.1.9
+   Compiling platforms v3.12.0
+   Compiling rustls v0.23.41
+   Compiling rustls-webpki v0.103.13
+   Compiling curve25519-dalek v4.0.0-rc.3
+   Compiling time-macros v0.2.30
+   Compiling boring-sys v4.22.0
+   Compiling want v0.3.1
+   Compiling darling v0.23.0
+   Compiling memoffset v0.9.1
+   Compiling inout v0.1.4
+   Compiling block-buffer v0.10.4
+   Compiling aho-corasick v1.1.4
+   Compiling foreign-types-macros v0.2.3
+   Compiling cookie v0.18.1
+   Compiling foreign-types-shared v0.3.1
+   Compiling deranged v0.5.8
+   Compiling parking_lot_core v0.9.12
+   Compiling powerfmt v0.2.0
+   Compiling regex-syntax v0.8.11
+   Compiling time v0.3.51
+   Compiling foreign-types v0.5.0
+   Compiling digest v0.10.7
+   Compiling cipher v0.4.4
+   Compiling hyper v1.10.1
+   Compiling regex-automata v0.4.14
+   Compiling serde_with_macros v3.21.0
+   Compiling url v2.5.8
+   Compiling num-traits v0.2.19
+   Compiling universal-hash v0.5.1
+   Compiling sync_wrapper v1.0.2
+   Compiling ring v0.16.20
+   Compiling openssl-macros v0.1.1
+   Compiling psl-types v2.0.11
+   Compiling libm v0.2.16
+   Compiling base64 v0.22.1
+   Compiling litrs v1.0.0
+   Compiling tower-layer v0.3.3
+   Compiling bitflags v1.3.2
+   Compiling utf8parse v0.2.2
+   Compiling scopeguard v1.2.0
+   Compiling opaque-debug v0.3.1
+   Compiling ipnet v2.12.0
+   Compiling heapless v0.8.0
+   Compiling byteorder v1.5.0
+   Compiling hash32 v0.3.1
+   Compiling hyper-util v0.1.20
+   Compiling poly1305 v0.8.0
+   Compiling lock_api v0.4.14
+   Compiling tower v0.5.3
+   Compiling anstyle-parse v1.0.0
+   Compiling document-features v0.2.12
+   Compiling publicsuffix v2.3.0
+   Compiling tokio-rustls v0.26.4
+   Compiling ppv-lite86 v0.2.21
+   Compiling serde_with v3.21.0
+   Compiling chacha20 v0.9.1
+   Compiling webpki-roots v1.0.8
+   Compiling serde_spanned v0.6.9
+   Compiling toml_datetime v0.6.11
+   Compiling aead v0.5.2
+   Compiling android_system_properties v0.1.5
+   Compiling once_cell v1.21.4
+   Compiling colorchoice v1.0.5
+   Compiling quiche v0.29.3 (/home/hatch/workspace/vray-revert/build1962/third_party/aether/quiche/quiche)
+   Compiling winnow v0.7.15
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling ip_network v0.4.1
+   Compiling thiserror v2.0.18
+   Compiling smoltcp v0.12.0
+   Compiling ryu v1.0.23
+   Compiling humantime v2.3.0
+   Compiling toml_write v0.1.2
+   Compiling spin v0.5.2
+   Compiling anstyle-query v1.1.5
+   Compiling ip_network_table-deps-treebitmap v0.5.0
+   Compiling anyhow v1.0.103
+   Compiling untrusted v0.7.1
+   Compiling anstyle v1.0.14
+   Compiling ip_network_table v0.2.0
+   Compiling anstream v1.0.0
+   Compiling toml_edit v0.22.27
+   Compiling qlog v0.18.0 (/home/hatch/workspace/vray-revert/build1962/third_party/aether/quiche/qlog)
+warning[E0602]: unknown lint: `l,_z,max_page_size=16384`
+  |
+  = note: requested on the command line with `-W l,_z,max_page_size=16384`
+  = note: `#[warn(unknown_lints)]` on by default
+
+warning[E0602]: unknown lint: `l,_z,common_page_size=16384`
+  |
+  = note: requested on the command line with `-W l,_z,common_page_size=16384`
+
+   Compiling serde_urlencoded v0.7.1
+   Compiling enum_dispatch v0.3.13
+   Compiling iana-time-zone v0.1.65
+   Compiling chacha20poly1305 v0.10.1
+   Compiling hyper-rustls v0.27.9
+   Compiling parking_lot v0.12.5
+   Compiling cookie_store v0.22.1
+   Compiling intrusive-collections v0.9.7
+   Compiling env_filter v2.0.0
+   Compiling rand_chacha v0.3.1
+   Compiling x25519-dalek v2.0.0-rc.3
+   Compiling tower-http v0.6.11
+   Compiling nix v0.25.1
+   Compiling hmac v0.12.1
+   Compiling blake2 v0.10.6
+   Compiling http-body-util v0.1.3
+   Compiling futures-executor v0.3.32
+   Compiling tokio-util v0.7.18
+   Compiling thiserror-impl v2.0.18
+   Compiling base64 v0.13.1
+   Compiling managed v0.8.0
+   Compiling debug_panic v0.2.1
+   Compiling either v1.16.0
+   Compiling hex v0.4.3
+   Compiling fnv v1.0.7
+   Compiling jiff v0.2.29
+   Compiling octets v0.3.6 (/home/hatch/workspace/vray-revert/build1962/third_party/aether/quiche/octets)
+For more information about this error, try `rustc --explain E0602`.
+warning: `octets` (lib) generated 2 warnings (2 duplicates)
+   Compiling boringtun v0.6.0
+error: failed to run custom build command for `boring-sys v4.22.0`
+
+Caused by:
+  process didn't exit successfully: `/home/hatch/workspace/vray-revert/build1962/third_party/aether/aether/target/release/build/boring-sys/fec1a6767de7033c/out/build_script_main` (exit status: 101)
+  --- stdout
+  cargo:rerun-if-env-changed=BORING_BSSL_PATH_aarch64-linux-android
+  cargo:rerun-if-env-changed=BORING_BSSL_PATH_aarch64_linux_android
+  cargo:rerun-if-env-changed=TARGET_BORING_BSSL_PATH
+  cargo:rerun-if-env-changed=BORING_BSSL_PATH
+  cargo:rerun-if-env-changed=BORING_BSSL_INCLUDE_PATH_aarch64-linux-android
+  cargo:rerun-if-env-changed=BORING_BSSL_INCLUDE_PATH_aarch64_linux_android
+  cargo:rerun-if-env-changed=TARGET_BORING_BSSL_INCLUDE_PATH
+  cargo:rerun-if-env-changed=BORING_BSSL_INCLUDE_PATH
+  cargo:rerun-if-env-changed=BORING_BSSL_SOURCE_PATH_aarch64-linux-android
+  cargo:rerun-if-env-changed=BORING_BSSL_SOURCE_PATH_aarch64_linux_android
+  cargo:rerun-if-env-changed=TARGET_BORING_BSSL_SOURCE_PATH
+  cargo:rerun-if-env-changed=BORING_BSSL_SOURCE_PATH
+  cargo:rerun-if-env-changed=BORING_BSSL_PRECOMPILED_BCM_O_aarch64-linux-android
+  cargo:rerun-if-env-changed=BORING_BSSL_PRECOMPILED_BCM_O_aarch64_linux_android
+  cargo:rerun-if-env-changed=TARGET_BORING_BSSL_PRECOMPILED_BCM_O
+  cargo:rerun-if-env-changed=BORING_BSSL_PRECOMPILED_BCM_O
+  cargo:rerun-if-env-changed=BORING_BSSL_ASSUME_PATCHED_aarch64-linux-android
+  cargo:rerun-if-env-changed=BORING_BSSL_ASSUME_PATCHED_aarch64_linux_android
+  cargo:rerun-if-env-changed=TARGET_BORING_BSSL_ASSUME_PATCHED
+  cargo:rerun-if-env-changed=BORING_BSSL_ASSUME_PATCHED
+  cargo:rerun-if-env-changed=BORING_BSSL_SYSROOT_aarch64-linux-android
+  cargo:rerun-if-env-changed=BORING_BSSL_SYSROOT_aarch64_linux_android
+  cargo:rerun-if-env-changed=TARGET_BORING_BSSL_SYSROOT
+  cargo:rerun-if-env-changed=BORING_BSSL_SYSROOT
+  cargo:rerun-if-env-changed=BORING_BSSL_COMPILER_EXTERNAL_TOOLCHAIN_aarch64-linux-android
+  cargo:rerun-if-env-changed=BORING_BSSL_COMPILER_EXTERNAL_TOOLCHAIN_aarch64_linux_android
+  cargo:rerun-if-env-changed=TARGET_BORING_BSSL_COMPILER_EXTERNAL_TOOLCHAIN
+  cargo:rerun-if-env-changed=BORING_BSSL_COMPILER_EXTERNAL_TOOLCHAIN
+  cargo:rerun-if-env-changed=DEBUG_aarch64-linux-android
+  cargo:rerun-if-env-changed=DEBUG_aarch64_linux_android
+  cargo:rerun-if-env-changed=TARGET_DEBUG
+  cargo:rerun-if-env-changed=DEBUG
+  cargo:rerun-if-env-changed=OPT_LEVEL_aarch64-linux-android
+  cargo:rerun-if-env-changed=OPT_LEVEL_aarch64_linux_android
+  cargo:rerun-if-env-changed=TARGET_OPT_LEVEL
+  cargo:rerun-if-env-changed=OPT_LEVEL
+  cargo:rerun-if-env-changed=ANDROID_NDK_HOME_aarch64-linux-android
+  cargo:rerun-if-env-changed=ANDROID_NDK_HOME_aarch64_linux_android
+  cargo:rerun-if-env-changed=TARGET_ANDROID_NDK_HOME
+  cargo:rerun-if-env-changed=ANDROID_NDK_HOME
+  cargo:rerun-if-env-changed=CMAKE_TOOLCHAIN_FILE_aarch64-linux-android
+  cargo:rerun-if-env-changed=CMAKE_TOOLCHAIN_FILE_aarch64_linux_android
+  cargo:rerun-if-env-changed=TARGET_CMAKE_TOOLCHAIN_FILE
+  cargo:rerun-if-env-changed=CMAKE_TOOLCHAIN_FILE
+  cargo:rerun-if-env-changed=BORING_BSSL_RUST_CPPLIB_aarch64-linux-android
+  cargo:rerun-if-env-changed=BORING_BSSL_RUST_CPPLIB_aarch64_linux_android
+  cargo:rerun-if-env-changed=TARGET_BORING_BSSL_RUST_CPPLIB
+  cargo:rerun-if-env-changed=BORING_BSSL_RUST_CPPLIB
+  cargo:rerun-if-env-changed=CC_aarch64-linux-android
+  cargo:rerun-if-env-changed=CC_aarch64_linux_android
+  cargo:rerun-if-env-changed=CXX_aarch64-linux-android
+  cargo:rerun-if-env-changed=CXX_aarch64_linux_android
+  cargo:rerun-if-env-changed=DOCS_RS
+  Initialized empty Git repository in /home/hatch/workspace/vray-revert/build1962/third_party/aether/aether/target/aarch64-linux-android/release/build/boring-sys/1f978684d6fbaf65/out/boringssl/.git/
+
+  CMAKE_GENERATOR_aarch64-linux-android = None
+  CMAKE_GENERATOR_aarch64_linux_android = None
+  TARGET_CMAKE_GENERATOR = None
+  CMAKE_GENERATOR = None
+  CMAKE_PREFIX_PATH_aarch64-linux-android = None
+  CMAKE_PREFIX_PATH_aarch64_linux_android = None
+  TARGET_CMAKE_PREFIX_PATH = None
+  CMAKE_PREFIX_PATH = None
+  CMAKE_aarch64-linux-android = None
+  CMAKE_aarch64_linux_android = None
+  TARGET_CMAKE = None
+  CMAKE = None
+  -- The C compiler identification is Clang 18.0.3
+  -- The CXX compiler identification is Clang 18.0.3
+  -- Detecting C compiler ABI info
+  -- Detecting C compiler ABI info - done
+  -- Check for working C compiler: /home/hatch/workspace/vray-revert/toolchain/ndk/android-ndk-r27c/toolchains/llvm/prebuilt/linux-x86_64/bin/clang - skipped
+  -- Detecting C compile features
+  -- Detecting C compile features - done
+  -- Detecting CXX compiler ABI info
+  -- Detecting CXX compiler ABI info - done
+  -- Check for working CXX compiler: /home/hatch/workspace/vray-revert/toolchain/ndk/android-ndk-r27c/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ - skipped
+  -- Detecting CXX compile features
+  -- Detecting CXX compile features - done
+  -- The ASM compiler identification is Clang with GNU-like command-line
+  -- Found assembler: /home/hatch/workspace/vray-revert/toolchain/ndk/android-ndk-r27c/toolchains/llvm/prebuilt/linux-x86_64/bin/clang
+  -- Configuring done (3.4s)
+  -- Generating done (0.2s)
+  -- Build files have been written to: /home/hatch/workspace/vray-revert/build1962/third_party/aether/aether/target/aarch64-linux-android/release/build/boring-sys/1f978684d6fbaf65/out/build
+  [  0%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/cipher_extra/chacha20_poly1305_armv8-apple.S.o
+  [  0%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/chacha/chacha-armv8-apple.S.o
+  [  1%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/fipsmodule/aesv8-armv8-apple.S.o
+  [  1%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/fipsmodule/aesv8-gcm-armv8-apple.S.o
+  [  1%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/fipsmodule/armv8-mont-apple.S.o
+  [  1%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/fipsmodule/bn-armv8-apple.S.o
+  [  2%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/fipsmodule/ghashv8-armv8-apple.S.o
+  [  2%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/fipsmodule/ghash-neon-armv8-apple.S.o
+  [  2%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/fipsmodule/p256-armv8-asm-apple.S.o
+  [  2%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/fipsmodule/sha1-armv8-apple.S.o
+  [  3%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/fipsmodule/sha256-armv8-apple.S.o
+  [  3%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/fipsmodule/p256_beeu-armv8-asm-apple.S.o
+  [  3%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/fipsmodule/sha512-armv8-apple.S.o
+  [  3%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/fipsmodule/vpaes-armv8-apple.S.o
+  [  3%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/test/trampoline-armv8-apple.S.o
+  [  4%] Building ASM object CMakeFiles/crypto.dir/apple-arm/crypto/chacha/chacha-armv4-apple.S.o
+  [  4%] Building ASM object CMakeFiles/crypto.dir/apple-arm/crypto/fipsmodule/aesv8-armv7-apple.S.o
+  [  4%] Building ASM object CMakeFiles/crypto.dir/apple-arm/crypto/fipsmodule/armv4-mont-apple.S.o
+  [  4%] Building ASM object CMakeFiles/crypto.dir/apple-arm/crypto/fipsmodule/bsaes-armv7-apple.S.o
+  [  4%] Building ASM object CMakeFiles/crypto.dir/apple-arm/crypto/fipsmodule/sha1-armv4-large-apple.S.o
+  [  4%] Building ASM object CMakeFiles/crypto.dir/apple-arm/crypto/fipsmodule/ghashv8-armv7-apple.S.o
+  [  5%] Building ASM object CMakeFiles/crypto.dir/apple-arm/crypto/fipsmodule/ghash-armv4-apple.S.o
+  [  5%] Building ASM object CMakeFiles/crypto.dir/apple-arm/crypto/fipsmodule/sha256-armv4-apple.S.o
+  [  5%] Building ASM object CMakeFiles/crypto.dir/apple-arm/crypto/fipsmodule/vpaes-armv7-apple.S.o
+  [  6%] Building ASM object CMakeFiles/crypto.dir/apple-arm/crypto/fipsmodule/sha512-armv4-apple.S.o
+  [  6%] Building ASM object CMakeFiles/crypto.dir/apple-arm/crypto/test/trampoline-armv4-apple.S.o
+  [  6%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/chacha/chacha-x86-apple.S.o
+  [  7%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/fipsmodule/aesni-x86-apple.S.o
+  [  7%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/fipsmodule/co-586-apple.S.o
+  [  7%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/fipsmodule/bn-586-apple.S.o
+  [  8%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/fipsmodule/ghash-x86-apple.S.o
+  [  8%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/fipsmodule/ghash-ssse3-x86-apple.S.o
+  [  8%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/fipsmodule/md5-586-apple.S.o
+  [  8%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/fipsmodule/sha256-586-apple.S.o
+  [  8%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/fipsmodule/sha1-586-apple.S.o
+  [  9%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/fipsmodule/sha512-586-apple.S.o
+  [  9%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/fipsmodule/vpaes-x86-apple.S.o
+  [  9%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/test/trampoline-x86-apple.S.o
+  [  9%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/fipsmodule/x86-mont-apple.S.o
+  [  9%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/chacha/chacha-x86_64-apple.S.o
+  [ 10%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/cipher_extra/aes128gcmsiv-x86_64-apple.S.o
+  [ 10%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/aesni-gcm-x86_64-apple.S.o
+  [ 10%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/cipher_extra/chacha20_poly1305_x86_64-apple.S.o
+  [ 10%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/aesni-x86_64-apple.S.o
+  [ 11%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/ghash-ssse3-x86_64-apple.S.o
+  [ 11%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/ghash-x86_64-apple.S.o
+  [ 11%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/md5-x86_64-apple.S.o
+  [ 11%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/p256-x86_64-asm-apple.S.o
+  [ 12%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/p256_beeu-x86_64-asm-apple.S.o
+  [ 12%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/rdrand-x86_64-apple.S.o
+  [ 12%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/rsaz-avx2-apple.S.o
+  [ 12%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/sha1-x86_64-apple.S.o
+  [ 13%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/sha256-x86_64-apple.S.o
+  [ 13%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/sha512-x86_64-apple.S.o
+  [ 13%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/vpaes-x86_64-apple.S.o
+  [ 13%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/x86_64-mont-apple.S.o
+  [ 14%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/x86_64-mont5-apple.S.o
+  [ 14%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/test/trampoline-x86_64-apple.S.o
+  [ 14%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/chacha/chacha-armv8-linux.S.o
+  [ 14%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/cipher_extra/chacha20_poly1305_armv8-linux.S.o
+  [ 15%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/fipsmodule/aesv8-armv8-linux.S.o
+  [ 15%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/fipsmodule/aesv8-gcm-armv8-linux.S.o
+  [ 15%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/fipsmodule/armv8-mont-linux.S.o
+  [ 15%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/fipsmodule/bn-armv8-linux.S.o
+  [ 15%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/fipsmodule/ghashv8-armv8-linux.S.o
+  [ 16%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/fipsmodule/ghash-neon-armv8-linux.S.o
+  [ 16%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/fipsmodule/p256-armv8-asm-linux.S.o
+  [ 16%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/fipsmodule/p256_beeu-armv8-asm-linux.S.o
+  [ 17%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/fipsmodule/sha256-armv8-linux.S.o
+  [ 16%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/fipsmodule/sha1-armv8-linux.S.o
+  [ 17%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/fipsmodule/sha512-armv8-linux.S.o
+  [ 17%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/fipsmodule/vpaes-armv8-linux.S.o
+  [ 18%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/test/trampoline-armv8-linux.S.o
+  [ 18%] Building ASM object CMakeFiles/crypto.dir/linux-arm/crypto/chacha/chacha-armv4-linux.S.o
+  [ 18%] Building ASM object CMakeFiles/crypto.dir/linux-arm/crypto/fipsmodule/aesv8-armv7-linux.S.o
+  [ 18%] Building ASM object CMakeFiles/crypto.dir/linux-arm/crypto/fipsmodule/armv4-mont-linux.S.o
+  [ 18%] Building ASM object CMakeFiles/crypto.dir/linux-arm/crypto/fipsmodule/bsaes-armv7-linux.S.o
+  [ 19%] Building ASM object CMakeFiles/crypto.dir/linux-arm/crypto/fipsmodule/ghash-armv4-linux.S.o
+  [ 19%] Building ASM object CMakeFiles/crypto.dir/linux-arm/crypto/fipsmodule/ghashv8-armv7-linux.S.o
+  [ 19%] Building ASM object CMakeFiles/crypto.dir/linux-arm/crypto/fipsmodule/sha1-armv4-large-linux.S.o
+  [ 19%] Building ASM object CMakeFiles/crypto.dir/linux-arm/crypto/fipsmodule/sha256-armv4-linux.S.o
+  [ 20%] Building ASM object CMakeFiles/crypto.dir/linux-arm/crypto/fipsmodule/sha512-armv4-linux.S.o
+  [ 20%] Building ASM object CMakeFiles/crypto.dir/linux-arm/crypto/test/trampoline-armv4-linux.S.o
+  [ 20%] Building ASM object CMakeFiles/crypto.dir/linux-arm/crypto/fipsmodule/vpaes-armv7-linux.S.o
+  [ 20%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/chacha/chacha-x86-linux.S.o
+  [ 21%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/fipsmodule/aesni-x86-linux.S.o
+  [ 21%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/fipsmodule/ghash-ssse3-x86-linux.S.o
+  [ 21%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/fipsmodule/bn-586-linux.S.o
+  [ 21%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/fipsmodule/co-586-linux.S.o
+  [ 22%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/fipsmodule/ghash-x86-linux.S.o
+  [ 22%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/fipsmodule/md5-586-linux.S.o
+  [ 22%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/fipsmodule/sha1-586-linux.S.o
+  [ 22%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/fipsmodule/sha256-586-linux.S.o
+  [ 23%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/fipsmodule/vpaes-x86-linux.S.o
+  [ 23%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/fipsmodule/sha512-586-linux.S.o
+  [ 23%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/fipsmodule/x86-mont-linux.S.o
+  [ 23%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/test/trampoline-x86-linux.S.o
+  [ 23%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/chacha/chacha-x86_64-linux.S.o
+  [ 25%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/cipher_extra/aes128gcmsiv-x86_64-linux.S.o
+  [ 25%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/cipher_extra/chacha20_poly1305_x86_64-linux.S.o
+  [ 25%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/aesni-gcm-x86_64-linux.S.o
+  [ 25%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/aesni-x86_64-linux.S.o
+  [ 26%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/ghash-ssse3-x86_64-linux.S.o
+  [ 26%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/ghash-x86_64-linux.S.o
+  [ 26%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/md5-x86_64-linux.S.o
+  [ 26%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/p256-x86_64-asm-linux.S.o
+  [ 27%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/p256_beeu-x86_64-asm-linux.S.o
+  [ 27%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/rdrand-x86_64-linux.S.o
+  [ 27%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/rsaz-avx2-linux.S.o
+  [ 27%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/sha1-x86_64-linux.S.o
+  [ 28%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/sha256-x86_64-linux.S.o
+  [ 28%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/sha512-x86_64-linux.S.o
+  [ 28%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/vpaes-x86_64-linux.S.o
+  [ 28%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/x86_64-mont-linux.S.o
+  [ 29%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/x86_64-mont5-linux.S.o
+  [ 29%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/test/trampoline-x86_64-linux.S.o
+  [ 29%] Building ASM object CMakeFiles/crypto.dir/src/crypto/curve25519/asm/x25519-asm-arm.S.o
+  [ 29%] Building ASM object CMakeFiles/crypto.dir/src/crypto/hrss/asm/poly_rq_mul.S.o
+  [ 30%] Building ASM object CMakeFiles/crypto.dir/src/crypto/poly1305/poly1305_arm_asm.S.o
+  [ 30%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/cipher_extra/chacha20_poly1305_armv8-win.S.o
+  [ 30%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/chacha/chacha-armv8-win.S.o
+  [ 30%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/fipsmodule/aesv8-armv8-win.S.o
+  [ 30%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/fipsmodule/aesv8-gcm-armv8-win.S.o
+  [ 31%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/fipsmodule/armv8-mont-win.S.o
+  [ 31%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/fipsmodule/bn-armv8-win.S.o
+  [ 31%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/fipsmodule/ghash-neon-armv8-win.S.o
+  [ 31%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/fipsmodule/ghashv8-armv8-win.S.o
+  [ 32%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/fipsmodule/p256-armv8-asm-win.S.o
+  [ 32%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/fipsmodule/p256_beeu-armv8-asm-win.S.o
+  [ 32%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/fipsmodule/sha1-armv8-win.S.o
+  [ 32%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/fipsmodule/sha256-armv8-win.S.o
+  [ 33%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/fipsmodule/sha512-armv8-win.S.o
+  [ 33%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/fipsmodule/vpaes-armv8-win.S.o
+  [ 33%] Building C object CMakeFiles/crypto.dir/err_data.c.o
+  [ 33%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/test/trampoline-armv8-win.S.o
+  [ 33%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_bool.c.o
+  [ 34%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_bitstr.c.o
+  [ 34%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_d2i_fp.c.o
+  [ 34%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_dup.c.o
+  [ 34%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_int.c.o
+  [ 35%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_gentm.c.o
+  [ 35%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_i2d_fp.c.o
+  [ 35%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_mbstr.c.o
+  [ 36%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_object.c.o
+  [ 36%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_octet.c.o
+  [ 36%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_strex.c.o
+  [ 36%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_strnid.c.o
+  [ 37%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_time.c.o
+  [ 37%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_type.c.o
+  [ 37%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_utctm.c.o
+  [ 37%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/asn1_par.c.o
+  [ 37%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/asn1_lib.c.o
+  [ 38%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/asn_pack.c.o
+  [ 38%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/f_int.c.o
+  [ 38%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/f_string.c.o
+  [ 38%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/posix_time.c.o
+  [ 39%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/tasn_dec.c.o
+  [ 39%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/tasn_enc.c.o
+  [ 39%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/tasn_fre.c.o
+  [ 39%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/tasn_new.c.o
+  [ 40%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/tasn_typ.c.o
+  [ 40%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/tasn_utl.c.o
+  [ 40%] Building C object CMakeFiles/crypto.dir/src/crypto/base64/base64.c.o
+  [ 40%] Building C object CMakeFiles/crypto.dir/src/crypto/bio/bio.c.o
+  [ 41%] Building C object CMakeFiles/crypto.dir/src/crypto/bio/bio_mem.c.o
+  [ 41%] Building C object CMakeFiles/crypto.dir/src/crypto/bio/connect.c.o
+  [ 41%] Building C object CMakeFiles/crypto.dir/src/crypto/bio/fd.c.o
+  [ 41%] Building C object CMakeFiles/crypto.dir/src/crypto/bio/file.c.o
+  [ 42%] Building C object CMakeFiles/crypto.dir/src/crypto/bio/hexdump.c.o
+  [ 42%] Building C object CMakeFiles/crypto.dir/src/crypto/bio/pair.c.o
+  [ 42%] Building C object CMakeFiles/crypto.dir/src/crypto/bio/printf.c.o
+  [ 42%] Building C object CMakeFiles/crypto.dir/src/crypto/bio/socket.c.o
+  [ 43%] Building C object CMakeFiles/crypto.dir/src/crypto/bio/socket_helper.c.o
+  [ 43%] Building C object CMakeFiles/crypto.dir/src/crypto/blake2/blake2.c.o
+  [ 43%] Building C object CMakeFiles/crypto.dir/src/crypto/bn_extra/bn_asn1.c.o
+  [ 43%] Building C object CMakeFiles/crypto.dir/src/crypto/bn_extra/convert.c.o
+  [ 43%] Building C object CMakeFiles/crypto.dir/src/crypto/buf/buf.c.o
+  [ 43%] Building C object CMakeFiles/crypto.dir/src/crypto/bytestring/ber.c.o
+  [ 44%] Building C object CMakeFiles/crypto.dir/src/crypto/bytestring/asn1_compat.c.o
+  [ 44%] Building C object CMakeFiles/crypto.dir/src/crypto/bytestring/cbb.c.o
+  [ 44%] Building C object CMakeFiles/crypto.dir/src/crypto/bytestring/cbs.c.o
+  [ 45%] Building C object CMakeFiles/crypto.dir/src/crypto/bytestring/unicode.c.o
+  [ 45%] Building C object CMakeFiles/crypto.dir/src/crypto/chacha/chacha.c.o
+  [ 45%] Building C object CMakeFiles/crypto.dir/src/crypto/cipher_extra/cipher_extra.c.o
+  [ 45%] Building C object CMakeFiles/crypto.dir/src/crypto/cipher_extra/derive_key.c.o
+  [ 46%] Building C object CMakeFiles/crypto.dir/src/crypto/cipher_extra/e_aesctrhmac.c.o
+  [ 46%] Building C object CMakeFiles/crypto.dir/src/crypto/cipher_extra/e_aesgcmsiv.c.o
+  [ 46%] Building C object CMakeFiles/crypto.dir/src/crypto/cipher_extra/e_chacha20poly1305.c.o
+  [ 46%] Building C object CMakeFiles/crypto.dir/src/crypto/cipher_extra/e_des.c.o
+  [ 47%] Building C object CMakeFiles/crypto.dir/src/crypto/cipher_extra/e_null.c.o
+  [ 47%] Building C object CMakeFiles/crypto.dir/src/crypto/cipher_extra/e_rc2.c.o
+  [ 47%] Building C object CMakeFiles/crypto.dir/src/crypto/cipher_extra/e_rc4.c.o
+  [ 47%] Building C object CMakeFiles/crypto.dir/src/crypto/cipher_extra/e_tls.c.o
+  [ 48%] Building C object CMakeFiles/crypto.dir/src/crypto/cipher_extra/tls_cbc.c.o
+  [ 48%] Building C object CMakeFiles/crypto.dir/src/crypto/conf/conf.c.o
+  [ 48%] Building C object CMakeFiles/crypto.dir/src/crypto/cpu_aarch64_apple.c.o
+  [ 48%] Building C object CMakeFiles/crypto.dir/src/crypto/cpu_aarch64_freebsd.c.o
+  [ 50%] Building C object CMakeFiles/crypto.dir/src/crypto/cpu_aarch64_fuchsia.c.o
+  [ 50%] Building C object CMakeFiles/crypto.dir/src/crypto/cpu_aarch64_linux.c.o
+  [ 50%] Building C object CMakeFiles/crypto.dir/src/crypto/cpu_aarch64_win.c.o
+  [ 50%] Building C object CMakeFiles/crypto.dir/src/crypto/cpu_arm.c.o
+  [ 51%] Building C object CMakeFiles/crypto.dir/src/crypto/cpu_arm_freebsd.c.o
+  [ 51%] Building C object CMakeFiles/crypto.dir/src/crypto/cpu_arm_linux.c.o
+  [ 51%] Building C object CMakeFiles/crypto.dir/src/crypto/cpu_intel.c.o
+  [ 51%] Building C object CMakeFiles/crypto.dir/src/crypto/curve25519/curve25519.c.o
+  [ 51%] Building C object CMakeFiles/crypto.dir/src/crypto/crypto.c.o
+  [ 52%] Building C object CMakeFiles/crypto.dir/src/crypto/curve25519/spake25519.c.o
+  [ 52%] Building C object CMakeFiles/crypto.dir/src/crypto/des/des.c.o
+  [ 52%] Building C object CMakeFiles/crypto.dir/src/crypto/dh_extra/dh_asn1.c.o
+  [ 52%] Building C object CMakeFiles/crypto.dir/src/crypto/dh_extra/params.c.o
+  [ 53%] Building C object CMakeFiles/crypto.dir/src/crypto/digest_extra/digest_extra.c.o
+  [ 53%] Building C object CMakeFiles/crypto.dir/src/crypto/dsa/dsa.c.o
+  [ 53%] Building C object CMakeFiles/crypto.dir/src/crypto/dsa/dsa_asn1.c.o
+  [ 53%] Building C object CMakeFiles/crypto.dir/src/crypto/ec_extra/ec_asn1.c.o
+  [ 54%] Building C object CMakeFiles/crypto.dir/src/crypto/ec_extra/ec_derive.c.o
+  [ 54%] Building C object CMakeFiles/crypto.dir/src/crypto/ec_extra/hash_to_curve.c.o
+  [ 54%] Building C object CMakeFiles/crypto.dir/src/crypto/ecdh_extra/ecdh_extra.c.o
+  [ 54%] Building C object CMakeFiles/crypto.dir/src/crypto/ecdsa_extra/ecdsa_asn1.c.o
+  [ 55%] Building C object CMakeFiles/crypto.dir/src/crypto/engine/engine.c.o
+  [ 55%] Building C object CMakeFiles/crypto.dir/src/crypto/err/err.c.o
+  [ 55%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/evp.c.o
+  [ 55%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/evp_asn1.c.o
+  [ 56%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/evp_ctx.c.o
+  [ 56%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/p_dsa_asn1.c.o
+  [ 56%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/p_ec.c.o
+  [ 56%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/p_ec_asn1.c.o
+  [ 57%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/p_ed25519.c.o
+  [ 57%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/p_ed25519_asn1.c.o
+  [ 57%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/p_hkdf.c.o
+  [ 57%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/p_rsa.c.o
+  [ 58%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/p_rsa_asn1.c.o
+  [ 58%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/p_x25519.c.o
+  [ 58%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/p_x25519_asn1.c.o
+  [ 58%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/pbkdf.c.o
+  [ 58%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/print.c.o
+  [ 59%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/scrypt.c.o
+  [ 59%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/sign.c.o
+  [ 59%] Building C object CMakeFiles/crypto.dir/src/crypto/ex_data.c.o
+  [ 59%] Building C object CMakeFiles/crypto.dir/src/crypto/fipsmodule/bcm.c.o
+  [ 60%] Building C object CMakeFiles/crypto.dir/src/crypto/fipsmodule/fips_shared_support.c.o
+  [ 60%] Building C object CMakeFiles/crypto.dir/src/crypto/hpke/hpke.c.o
+  [ 60%] Building C object CMakeFiles/crypto.dir/src/crypto/hrss/hrss.c.o
+  [ 60%] Building C object CMakeFiles/crypto.dir/src/crypto/kyber/keccak.c.o
+  [ 61%] Building C object CMakeFiles/crypto.dir/src/crypto/kyber/kyber.c.o
+  [ 61%] Building C object CMakeFiles/crypto.dir/src/crypto/lhash/lhash.c.o
+  [ 61%] Building C object CMakeFiles/crypto.dir/src/crypto/mem.c.o
+  [ 61%] Building C object CMakeFiles/crypto.dir/src/crypto/obj/obj.c.o
+  [ 62%] Building C object CMakeFiles/crypto.dir/src/crypto/obj/obj_xref.c.o
+  [ 62%] Building C object CMakeFiles/crypto.dir/src/crypto/pem/pem_all.c.o
+  [ 62%] Building C object CMakeFiles/crypto.dir/src/crypto/pem/pem_info.c.o
+  [ 62%] Building C object CMakeFiles/crypto.dir/src/crypto/pem/pem_lib.c.o
+  [ 63%] Building C object CMakeFiles/crypto.dir/src/crypto/pem/pem_oth.c.o
+  [ 63%] Building C object CMakeFiles/crypto.dir/src/crypto/pem/pem_pk8.c.o
+  [ 63%] Building C object CMakeFiles/crypto.dir/src/crypto/pem/pem_pkey.c.o
+  [ 63%] Building C object CMakeFiles/crypto.dir/src/crypto/pem/pem_x509.c.o
+  [ 64%] Building C object CMakeFiles/crypto.dir/src/crypto/pem/pem_xaux.c.o
+  [ 64%] Building C object CMakeFiles/crypto.dir/src/crypto/pkcs7/pkcs7.c.o
+  [ 64%] Building C object CMakeFiles/crypto.dir/src/crypto/pkcs7/pkcs7_x509.c.o
+  [ 64%] Building C object CMakeFiles/crypto.dir/src/crypto/pkcs8/p5_pbev2.c.o
+  [ 64%] Building C object CMakeFiles/crypto.dir/src/crypto/pkcs8/pkcs8.c.o
+  [ 65%] Building C object CMakeFiles/crypto.dir/src/crypto/pkcs8/pkcs8_x509.c.o
+  [ 65%] Building C object CMakeFiles/crypto.dir/src/crypto/poly1305/poly1305.c.o
+  [ 65%] Building C object CMakeFiles/crypto.dir/src/crypto/poly1305/poly1305_arm.c.o
+  [ 65%] Building C object CMakeFiles/crypto.dir/src/crypto/poly1305/poly1305_vec.c.o
+  [ 66%] Building C object CMakeFiles/crypto.dir/src/crypto/pool/pool.c.o
+  [ 66%] Building C object CMakeFiles/crypto.dir/src/crypto/rand_extra/deterministic.c.o
+  [ 66%] Building C object CMakeFiles/crypto.dir/src/crypto/rand_extra/forkunsafe.c.o
+  [ 66%] Building C object CMakeFiles/crypto.dir/src/crypto/rand_extra/fuchsia.c.o
+  [ 67%] Building C object CMakeFiles/crypto.dir/src/crypto/rand_extra/passive.c.o
+  [ 67%] Building C object CMakeFiles/crypto.dir/src/crypto/rand_extra/rand_extra.c.o
+  [ 67%] Building C object CMakeFiles/crypto.dir/src/crypto/rand_extra/windows.c.o
+  [ 67%] Building C object CMakeFiles/crypto.dir/src/crypto/rc4/rc4.c.o
+  [ 67%] Building C object CMakeFiles/crypto.dir/src/crypto/refcount_lock.c.o
+  [ 68%] Building C object CMakeFiles/crypto.dir/src/crypto/refcount_c11.c.o
+  [ 68%] Building C object CMakeFiles/crypto.dir/src/crypto/rsa_extra/rsa_asn1.c.o
+  [ 69%] Building C object CMakeFiles/crypto.dir/src/crypto/rsa_extra/rsa_print.c.o
+  [ 69%] Building C object CMakeFiles/crypto.dir/src/crypto/rsa_extra/rsa_crypt.c.o
+  [ 69%] Building C object CMakeFiles/crypto.dir/src/crypto/siphash/siphash.c.o
+  [ 69%] Building C object CMakeFiles/crypto.dir/src/crypto/stack/stack.c.o
+  [ 69%] Building C object CMakeFiles/crypto.dir/src/crypto/thread.c.o
+  [ 70%] Building C object CMakeFiles/crypto.dir/src/crypto/thread_none.c.o
+  [ 70%] Building C object CMakeFiles/crypto.dir/src/crypto/thread_pthread.c.o
+  [ 70%] Building C object CMakeFiles/crypto.dir/src/crypto/thread_win.c.o
+  [ 70%] Building C object CMakeFiles/crypto.dir/src/crypto/trust_token/pmbtoken.c.o
+  [ 71%] Building C object CMakeFiles/crypto.dir/src/crypto/trust_token/trust_token.c.o
+  [ 71%] Building C object CMakeFiles/crypto.dir/src/crypto/trust_token/voprf.c.o
+  [ 71%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/a_digest.c.o
+  [ 71%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/a_sign.c.o
+  [ 71%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/a_verify.c.o
+  [ 72%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/algorithm.c.o
+  [ 72%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/asn1_gen.c.o
+  [ 72%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/by_dir.c.o
+  [ 72%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/by_file.c.o
+  [ 73%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/i2d_pr.c.o
+  [ 73%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/name_print.c.o
+  [ 73%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/policy.c.o
+  [ 73%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/rsa_pss.c.o
+  [ 75%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/t_crl.c.o
+  [ 75%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/t_req.c.o
+  [ 75%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/t_x509.c.o
+  [ 75%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/t_x509a.c.o
+  [ 76%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509.c.o
+  [ 76%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_att.c.o
+  [ 76%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_cmp.c.o
+  [ 76%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_d2.c.o
+  [ 77%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_def.c.o
+  [ 76%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_ext.c.o
+  [ 77%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_lu.c.o
+  [ 77%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_obj.c.o
+  [ 78%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_req.c.o
+  [ 78%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_set.c.o
+  [ 78%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_trs.c.o
+  [ 78%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_txt.c.o
+  [ 79%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_v3.c.o
+  [ 79%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_vfy.c.o
+  [ 79%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509cset.c.o
+  [ 79%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_vpm.c.o
+  [ 79%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509name.c.o
+  [ 80%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509rset.c.o
+  [ 80%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509spki.c.o
+  [ 80%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_algor.c.o
+  [ 80%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_all.c.o
+  [ 81%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_attrib.c.o
+  [ 81%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_crl.c.o
+  [ 81%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_exten.c.o
+  [ 81%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_info.c.o
+  [ 82%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_name.c.o
+  [ 82%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_pkey.c.o
+  [ 82%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_pubkey.c.o
+  [ 82%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_req.c.o
+  [ 83%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_sig.c.o
+  [ 83%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_spki.c.o
+  [ 83%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_val.c.o
+  [ 83%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_x509.c.o
+  [ 84%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_x509a.c.o
+  [ 84%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_akey.c.o
+  [ 84%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_akeya.c.o
+  [ 84%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_alt.c.o
+  [ 85%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_bcons.c.o
+  [ 85%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_bitst.c.o
+  [ 85%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_conf.c.o
+  [ 85%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_cpols.c.o
+  [ 85%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_crld.c.o
+  [ 86%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_enum.c.o
+  [ 86%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_extku.c.o
+  [ 86%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_genn.c.o
+  [ 86%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_ia5.c.o
+  [ 87%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_info.c.o
+  [ 87%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_lib.c.o
+  [ 87%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_int.c.o
+  [ 87%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_ncons.c.o
+  [ 88%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_ocsp.c.o
+  [ 88%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_pcons.c.o
+  [ 88%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_pmaps.c.o
+  [ 88%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_prn.c.o
+  [ 89%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_purp.c.o
+  [ 89%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_skey.c.o
+  [ 89%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_utl.c.o
+  [ 89%] Linking C static library libcrypto.a
+  [ 89%] Built target crypto
+  [ 89%] Building CXX object CMakeFiles/ssl.dir/src/ssl/d1_both.cc.o
+  [ 89%] Building CXX object CMakeFiles/ssl.dir/src/ssl/d1_lib.cc.o
+  [ 90%] Building CXX object CMakeFiles/ssl.dir/src/ssl/bio_ssl.cc.o
+  [ 90%] Building CXX object CMakeFiles/ssl.dir/src/ssl/d1_pkt.cc.o
+  [ 90%] Building CXX object CMakeFiles/ssl.dir/src/ssl/dtls_method.cc.o
+  [ 91%] Building CXX object CMakeFiles/ssl.dir/src/ssl/d1_srtp.cc.o
+  [ 91%] Building CXX object CMakeFiles/ssl.dir/src/ssl/dtls_record.cc.o
+  [ 91%] Building CXX object CMakeFiles/ssl.dir/src/ssl/encrypted_client_hello.cc.o
+  [ 92%] Building CXX object CMakeFiles/ssl.dir/src/ssl/extensions.cc.o
+  [ 92%] Building CXX object CMakeFiles/ssl.dir/src/ssl/handoff.cc.o
+  [ 92%] Building CXX object CMakeFiles/ssl.dir/src/ssl/handshake.cc.o
+  [ 92%] Building CXX object CMakeFiles/ssl.dir/src/ssl/handshake_client.cc.o
+  [ 92%] Building CXX object CMakeFiles/ssl.dir/src/ssl/handshake_server.cc.o
+  [ 93%] Building CXX object CMakeFiles/ssl.dir/src/ssl/s3_both.cc.o
+  [ 93%] Building CXX object CMakeFiles/ssl.dir/src/ssl/s3_lib.cc.o
+  [ 93%] Building CXX object CMakeFiles/ssl.dir/src/ssl/s3_pkt.cc.o
+  [ 93%] Building CXX object CMakeFiles/ssl.dir/src/ssl/ssl_aead_ctx.cc.o
+  [ 94%] Building CXX object CMakeFiles/ssl.dir/src/ssl/ssl_asn1.cc.o
+  [ 93%] Building CXX object CMakeFiles/ssl.dir/src/ssl/ssl_buffer.cc.o
+  [ 94%] Building CXX object CMakeFiles/ssl.dir/src/ssl/ssl_cert.cc.o
+  [ 94%] Building CXX object CMakeFiles/ssl.dir/src/ssl/ssl_cipher.cc.o
+  [ 94%] Building CXX object CMakeFiles/ssl.dir/src/ssl/ssl_key_share.cc.o
+  [ 95%] Building CXX object CMakeFiles/ssl.dir/src/ssl/ssl_file.cc.o
+  [ 95%] Building CXX object CMakeFiles/ssl.dir/src/ssl/ssl_lib.cc.o
+  [ 95%] Building CXX object CMakeFiles/ssl.dir/src/ssl/ssl_privkey.cc.o
+  [ 96%] Building CXX object CMakeFiles/ssl.dir/src/ssl/ssl_session.cc.o
+  [ 96%] Building CXX object CMakeFiles/ssl.dir/src/ssl/ssl_stat.cc.o
+  [ 96%] Building CXX object CMakeFiles/ssl.dir/src/ssl/ssl_transcript.cc.o
+  [ 96%] Building CXX object CMakeFiles/ssl.dir/src/ssl/ssl_versions.cc.o
+  [ 97%] Building CXX object CMakeFiles/ssl.dir/src/ssl/ssl_x509.cc.o
+  [ 97%] Building CXX object CMakeFiles/ssl.dir/src/ssl/t1_enc.cc.o
+  [ 97%] Building CXX object CMakeFiles/ssl.dir/src/ssl/tls13_client.cc.o
+  [ 97%] Building CXX object CMakeFiles/ssl.dir/src/ssl/tls13_both.cc.o
+  [ 98%] Building CXX object CMakeFiles/ssl.dir/src/ssl/tls13_enc.cc.o
+  [ 98%] Building CXX object CMakeFiles/ssl.dir/src/ssl/tls13_server.cc.o
+  [ 98%] Building CXX object CMakeFiles/ssl.dir/src/ssl/tls_method.cc.o
+  [ 98%] Building CXX object CMakeFiles/ssl.dir/src/ssl/tls_record.cc.o
+  [100%] Linking CXX static library libssl.a
+  [100%] Built target ssl
+  cargo:root=/home/hatch/workspace/vray-revert/build1962/third_party/aether/aether/target/aarch64-linux-android/release/build/boring-sys/1f978684d6fbaf65/out
+  -- Configuring done (0.2s)
+  -- The C compiler identification is Clang 18.0.3
+  -- The CXX compiler identification is Clang 18.0.3
+  -- Detecting C compiler ABI info
+  -- Detecting C compiler ABI info - done
+  -- Check for working C compiler: /home/hatch/workspace/vray-revert/toolchain/ndk/android-ndk-r27c/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android24-clang - skipped
+  -- Detecting C compile features
+  -- Detecting C compile features - done
+  -- Detecting CXX compiler ABI info
+  -- Detecting CXX compiler ABI info - done
+  -- Check for working CXX compiler: /home/hatch/workspace/vray-revert/toolchain/ndk/android-ndk-r27c/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android24-clang++ - skipped
+  -- Detecting CXX compile features
+  -- Detecting CXX compile features - done
+  -- The ASM compiler identification is Clang with GNU-like command-line
+  -- Found assembler: /home/hatch/workspace/vray-revert/toolchain/ndk/android-ndk-r27c/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android24-clang
+  -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+  -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+  -- Looking for pthread_create in pthreads
+  -- Looking for pthread_create in pthreads - not found
+  -- Looking for pthread_create in pthread
+  -- Looking for pthread_create in pthread - not found
+  -- Check if compiler accepts -pthread
+  -- Check if compiler accepts -pthread - yes
+  -- Found Threads: TRUE  
+  -- Configuring done (4.3s)
+  -- Generating done (0.2s)
+  -- Build files have been written to: /home/hatch/workspace/vray-revert/build1962/third_party/aether/aether/target/aarch64-linux-android/release/build/boring-sys/1f978684d6fbaf65/out/build
+  [  0%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/chacha/chacha-armv8-apple.S.o
+  [  0%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/cipher_extra/chacha20_poly1305_armv8-apple.S.o
+  [  1%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/fipsmodule/aesv8-armv8-apple.S.o
+  [  1%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/fipsmodule/aesv8-gcm-armv8-apple.S.o
+  [  1%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/fipsmodule/armv8-mont-apple.S.o
+  [  2%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/fipsmodule/ghash-neon-armv8-apple.S.o
+  [  2%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/fipsmodule/ghashv8-armv8-apple.S.o
+  [  2%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/fipsmodule/bn-armv8-apple.S.o
+  [  2%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/fipsmodule/p256-armv8-asm-apple.S.o
+  [  2%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/fipsmodule/p256_beeu-armv8-asm-apple.S.o
+  [  2%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/fipsmodule/sha1-armv8-apple.S.o
+  [  3%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/fipsmodule/sha256-armv8-apple.S.o
+  [  3%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/fipsmodule/sha512-armv8-apple.S.o
+  [  3%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/fipsmodule/vpaes-armv8-apple.S.o
+  [  4%] Building ASM object CMakeFiles/crypto.dir/apple-arm/crypto/chacha/chacha-armv4-apple.S.o
+  [  4%] Building ASM object CMakeFiles/crypto.dir/apple-aarch64/crypto/test/trampoline-armv8-apple.S.o
+  [  4%] Building ASM object CMakeFiles/crypto.dir/apple-arm/crypto/fipsmodule/aesv8-armv7-apple.S.o
+  [  4%] Building ASM object CMakeFiles/crypto.dir/apple-arm/crypto/fipsmodule/armv4-mont-apple.S.o
+  [  5%] Building ASM object CMakeFiles/crypto.dir/apple-arm/crypto/fipsmodule/bsaes-armv7-apple.S.o
+  [  5%] Building ASM object CMakeFiles/crypto.dir/apple-arm/crypto/fipsmodule/ghash-armv4-apple.S.o
+  [  5%] Building ASM object CMakeFiles/crypto.dir/apple-arm/crypto/fipsmodule/ghashv8-armv7-apple.S.o
+  [  5%] Building ASM object CMakeFiles/crypto.dir/apple-arm/crypto/fipsmodule/sha1-armv4-large-apple.S.o
+  [  5%] Building ASM object CMakeFiles/crypto.dir/apple-arm/crypto/fipsmodule/sha256-armv4-apple.S.o
+  [  6%] Building ASM object CMakeFiles/crypto.dir/apple-arm/crypto/fipsmodule/sha512-armv4-apple.S.o
+  [  6%] Building ASM object CMakeFiles/crypto.dir/apple-arm/crypto/fipsmodule/vpaes-armv7-apple.S.o
+  [  6%] Building ASM object CMakeFiles/crypto.dir/apple-arm/crypto/test/trampoline-armv4-apple.S.o
+  [  6%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/chacha/chacha-x86-apple.S.o
+  [  8%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/fipsmodule/aesni-x86-apple.S.o
+  [  8%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/fipsmodule/bn-586-apple.S.o
+  [  8%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/fipsmodule/co-586-apple.S.o
+  [  8%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/fipsmodule/ghash-ssse3-x86-apple.S.o
+  [  8%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/fipsmodule/md5-586-apple.S.o
+  [  9%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/fipsmodule/ghash-x86-apple.S.o
+  [  9%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/fipsmodule/sha1-586-apple.S.o
+  [  9%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/fipsmodule/sha256-586-apple.S.o
+  [ 10%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/fipsmodule/sha512-586-apple.S.o
+  [ 10%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/fipsmodule/vpaes-x86-apple.S.o
+  [ 10%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/fipsmodule/x86-mont-apple.S.o
+  [ 10%] Building ASM object CMakeFiles/crypto.dir/apple-x86/crypto/test/trampoline-x86-apple.S.o
+  [ 10%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/chacha/chacha-x86_64-apple.S.o
+  [ 11%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/cipher_extra/aes128gcmsiv-x86_64-apple.S.o
+  [ 11%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/cipher_extra/chacha20_poly1305_x86_64-apple.S.o
+  [ 11%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/aesni-gcm-x86_64-apple.S.o
+  [ 11%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/aesni-x86_64-apple.S.o
+  [ 12%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/ghash-ssse3-x86_64-apple.S.o
+  [ 12%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/ghash-x86_64-apple.S.o
+  [ 12%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/md5-x86_64-apple.S.o
+  [ 12%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/p256-x86_64-asm-apple.S.o
+  [ 13%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/p256_beeu-x86_64-asm-apple.S.o
+  [ 13%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/rdrand-x86_64-apple.S.o
+  [ 13%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/rsaz-avx2-apple.S.o
+  [ 13%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/sha1-x86_64-apple.S.o
+  [ 15%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/sha256-x86_64-apple.S.o
+  [ 15%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/sha512-x86_64-apple.S.o
+  [ 15%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/vpaes-x86_64-apple.S.o
+  [ 15%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/x86_64-mont-apple.S.o
+  [ 16%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/fipsmodule/x86_64-mont5-apple.S.o
+  [ 16%] Building ASM object CMakeFiles/crypto.dir/apple-x86_64/crypto/test/trampoline-x86_64-apple.S.o
+  [ 16%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/chacha/chacha-armv8-linux.S.o
+  [ 16%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/cipher_extra/chacha20_poly1305_armv8-linux.S.o
+  [ 17%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/fipsmodule/aesv8-armv8-linux.S.o
+  [ 17%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/fipsmodule/aesv8-gcm-armv8-linux.S.o
+  [ 17%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/fipsmodule/armv8-mont-linux.S.o
+  [ 18%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/fipsmodule/bn-armv8-linux.S.o
+  [ 18%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/fipsmodule/ghash-neon-armv8-linux.S.o
+  [ 18%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/fipsmodule/ghashv8-armv8-linux.S.o
+  [ 18%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/fipsmodule/p256_beeu-armv8-asm-linux.S.o
+  [ 18%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/fipsmodule/p256-armv8-asm-linux.S.o
+  [ 18%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/fipsmodule/sha1-armv8-linux.S.o
+  [ 18%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/fipsmodule/vpaes-armv8-linux.S.o
+  [ 18%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/fipsmodule/sha512-armv8-linux.S.o
+  [ 19%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/fipsmodule/sha256-armv8-linux.S.o
+  [ 19%] Building ASM object CMakeFiles/crypto.dir/linux-aarch64/crypto/test/trampoline-armv8-linux.S.o
+  [ 20%] Building ASM object CMakeFiles/crypto.dir/linux-arm/crypto/chacha/chacha-armv4-linux.S.o
+  [ 20%] Building ASM object CMakeFiles/crypto.dir/linux-arm/crypto/fipsmodule/armv4-mont-linux.S.o
+  [ 20%] Building ASM object CMakeFiles/crypto.dir/linux-arm/crypto/fipsmodule/aesv8-armv7-linux.S.o
+  [ 20%] Building ASM object CMakeFiles/crypto.dir/linux-arm/crypto/fipsmodule/bsaes-armv7-linux.S.o
+  [ 22%] Building ASM object CMakeFiles/crypto.dir/linux-arm/crypto/fipsmodule/ghash-armv4-linux.S.o
+  [ 22%] Building ASM object CMakeFiles/crypto.dir/linux-arm/crypto/fipsmodule/ghashv8-armv7-linux.S.o
+  [ 22%] Building ASM object CMakeFiles/crypto.dir/linux-arm/crypto/fipsmodule/sha1-armv4-large-linux.S.o
+  [ 22%] Building ASM object CMakeFiles/crypto.dir/linux-arm/crypto/fipsmodule/sha256-armv4-linux.S.o
+  [ 23%] Building ASM object CMakeFiles/crypto.dir/linux-arm/crypto/fipsmodule/sha512-armv4-linux.S.o
+  [ 23%] Building ASM object CMakeFiles/crypto.dir/linux-arm/crypto/fipsmodule/vpaes-armv7-linux.S.o
+  [ 23%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/chacha/chacha-x86-linux.S.o
+  [ 23%] Building ASM object CMakeFiles/crypto.dir/linux-arm/crypto/test/trampoline-armv4-linux.S.o
+  [ 24%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/fipsmodule/aesni-x86-linux.S.o
+  [ 24%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/fipsmodule/bn-586-linux.S.o
+  [ 24%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/fipsmodule/co-586-linux.S.o
+  [ 24%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/fipsmodule/ghash-ssse3-x86-linux.S.o
+  [ 25%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/fipsmodule/ghash-x86-linux.S.o
+  [ 25%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/fipsmodule/md5-586-linux.S.o
+  [ 25%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/fipsmodule/sha1-586-linux.S.o
+  [ 25%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/fipsmodule/sha256-586-linux.S.o
+  [ 25%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/fipsmodule/sha512-586-linux.S.o
+  [ 26%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/fipsmodule/vpaes-x86-linux.S.o
+  [ 26%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/fipsmodule/x86-mont-linux.S.o
+  [ 26%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/chacha/chacha-x86_64-linux.S.o
+  [ 26%] Building ASM object CMakeFiles/crypto.dir/linux-x86/crypto/test/trampoline-x86-linux.S.o
+  [ 27%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/cipher_extra/aes128gcmsiv-x86_64-linux.S.o
+  [ 27%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/cipher_extra/chacha20_poly1305_x86_64-linux.S.o
+  [ 27%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/aesni-gcm-x86_64-linux.S.o
+  [ 27%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/aesni-x86_64-linux.S.o
+  [ 29%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/ghash-ssse3-x86_64-linux.S.o
+  [ 29%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/ghash-x86_64-linux.S.o
+  [ 29%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/p256-x86_64-asm-linux.S.o
+  [ 29%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/md5-x86_64-linux.S.o
+  [ 29%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/rdrand-x86_64-linux.S.o
+  [ 30%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/p256_beeu-x86_64-asm-linux.S.o
+  [ 30%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/rsaz-avx2-linux.S.o
+  [ 30%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/sha1-x86_64-linux.S.o
+  [ 31%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/sha256-x86_64-linux.S.o
+  [ 31%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/sha512-x86_64-linux.S.o
+  [ 31%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/vpaes-x86_64-linux.S.o
+  [ 31%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/x86_64-mont-linux.S.o
+  [ 32%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/fipsmodule/x86_64-mont5-linux.S.o
+  [ 32%] Building ASM object CMakeFiles/crypto.dir/linux-x86_64/crypto/test/trampoline-x86_64-linux.S.o
+  [ 32%] Building ASM object CMakeFiles/crypto.dir/src/crypto/curve25519/asm/x25519-asm-arm.S.o
+  [ 32%] Building ASM object CMakeFiles/crypto.dir/src/crypto/hrss/asm/poly_rq_mul.S.o
+  [ 33%] Building ASM object CMakeFiles/crypto.dir/src/crypto/poly1305/poly1305_arm_asm.S.o
+  [ 33%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/chacha/chacha-armv8-win.S.o
+  [ 33%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/cipher_extra/chacha20_poly1305_armv8-win.S.o
+  [ 33%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/fipsmodule/aesv8-armv8-win.S.o
+  [ 33%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/fipsmodule/aesv8-gcm-armv8-win.S.o
+  [ 34%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/fipsmodule/armv8-mont-win.S.o
+  [ 34%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/fipsmodule/bn-armv8-win.S.o
+  [ 34%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/fipsmodule/ghash-neon-armv8-win.S.o
+  [ 34%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/fipsmodule/ghashv8-armv8-win.S.o
+  [ 36%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/fipsmodule/p256-armv8-asm-win.S.o
+  [ 36%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/fipsmodule/p256_beeu-armv8-asm-win.S.o
+  [ 37%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/fipsmodule/sha512-armv8-win.S.o
+  [ 37%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/fipsmodule/sha1-armv8-win.S.o
+  [ 37%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/fipsmodule/sha256-armv8-win.S.o
+  [ 37%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/fipsmodule/vpaes-armv8-win.S.o
+  [ 37%] Building ASM object CMakeFiles/crypto.dir/win-aarch64/crypto/test/trampoline-armv8-win.S.o
+  [ 37%] Building C object CMakeFiles/crypto.dir/err_data.c.o
+  [ 38%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_bitstr.c.o
+  [ 38%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_bool.c.o
+  [ 38%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_dup.c.o
+  [ 38%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_d2i_fp.c.o
+  [ 38%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_i2d_fp.c.o
+  [ 38%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_int.c.o
+  [ 39%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_gentm.c.o
+  [ 39%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_mbstr.c.o
+  [ 40%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_object.c.o
+  [ 40%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_octet.c.o
+  [ 40%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_strex.c.o
+  [ 40%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_strnid.c.o
+  [ 41%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_time.c.o
+  [ 41%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_type.c.o
+  [ 41%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/asn1_lib.c.o
+  [ 41%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/a_utctm.c.o
+  [ 43%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/asn_pack.c.o
+  [ 41%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/asn1_par.c.o
+  [ 43%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/f_int.c.o
+  [ 43%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/f_string.c.o
+  [ 43%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/posix_time.c.o
+  [ 44%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/tasn_dec.c.o
+  [ 44%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/tasn_enc.c.o
+  [ 44%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/tasn_fre.c.o
+  [ 44%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/tasn_new.c.o
+  [ 45%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/tasn_typ.c.o
+  [ 45%] Building C object CMakeFiles/crypto.dir/src/crypto/asn1/tasn_utl.c.o
+  [ 45%] Building C object CMakeFiles/crypto.dir/src/crypto/base64/base64.c.o
+  [ 45%] Building C object CMakeFiles/crypto.dir/src/crypto/bio/bio.c.o
+  [ 46%] Building C object CMakeFiles/crypto.dir/src/crypto/bio/bio_mem.c.o
+  [ 46%] Building C object CMakeFiles/crypto.dir/src/crypto/bio/connect.c.o
+  [ 46%] Building C object CMakeFiles/crypto.dir/src/crypto/bio/fd.c.o
+  [ 46%] Building C object CMakeFiles/crypto.dir/src/crypto/bio/file.c.o
+  [ 47%] Building C object CMakeFiles/crypto.dir/src/crypto/bio/hexdump.c.o
+  [ 47%] Building C object CMakeFiles/crypto.dir/src/crypto/bio/pair.c.o
+  [ 47%] Building C object CMakeFiles/crypto.dir/src/crypto/bio/printf.c.o
+  [ 47%] Building C object CMakeFiles/crypto.dir/src/crypto/bio/socket.c.o
+  [ 48%] Building C object CMakeFiles/crypto.dir/src/crypto/bio/socket_helper.c.o
+  [ 48%] Building C object CMakeFiles/crypto.dir/src/crypto/blake2/blake2.c.o
+  [ 48%] Building C object CMakeFiles/crypto.dir/src/crypto/bn_extra/bn_asn1.c.o
+  [ 48%] Building C object CMakeFiles/crypto.dir/src/crypto/bn_extra/convert.c.o
+  [ 48%] Building C object CMakeFiles/crypto.dir/src/crypto/buf/buf.c.o
+  [ 48%] Building C object CMakeFiles/crypto.dir/src/crypto/bytestring/ber.c.o
+  [ 50%] Building C object CMakeFiles/crypto.dir/src/crypto/bytestring/asn1_compat.c.o
+  [ 50%] Building C object CMakeFiles/crypto.dir/src/crypto/bytestring/cbb.c.o
+  [ 50%] Building C object CMakeFiles/crypto.dir/src/crypto/bytestring/cbs.c.o
+  [ 51%] Building C object CMakeFiles/crypto.dir/src/crypto/bytestring/unicode.c.o
+  [ 51%] Building C object CMakeFiles/crypto.dir/src/crypto/chacha/chacha.c.o
+  [ 51%] Building C object CMakeFiles/crypto.dir/src/crypto/cipher_extra/cipher_extra.c.o
+  [ 52%] Building C object CMakeFiles/crypto.dir/src/crypto/cipher_extra/e_aesctrhmac.c.o
+  [ 52%] Building C object CMakeFiles/crypto.dir/src/crypto/cipher_extra/derive_key.c.o
+  [ 52%] Building C object CMakeFiles/crypto.dir/src/crypto/cipher_extra/e_aesgcmsiv.c.o
+  [ 52%] Building C object CMakeFiles/crypto.dir/src/crypto/cipher_extra/e_chacha20poly1305.c.o
+  [ 53%] Building C object CMakeFiles/crypto.dir/src/crypto/cipher_extra/e_null.c.o
+  [ 53%] Building C object CMakeFiles/crypto.dir/src/crypto/cipher_extra/e_des.c.o
+  [ 53%] Building C object CMakeFiles/crypto.dir/src/crypto/cipher_extra/e_rc2.c.o
+  [ 53%] Building C object CMakeFiles/crypto.dir/src/crypto/cipher_extra/e_rc4.c.o
+  [ 53%] Building C object CMakeFiles/crypto.dir/src/crypto/cipher_extra/e_tls.c.o
+  [ 54%] Building C object CMakeFiles/crypto.dir/src/crypto/cipher_extra/tls_cbc.c.o
+  [ 54%] Building C object CMakeFiles/crypto.dir/src/crypto/conf/conf.c.o
+  [ 54%] Building C object CMakeFiles/crypto.dir/src/crypto/cpu_aarch64_apple.c.o
+  [ 54%] Building C object CMakeFiles/crypto.dir/src/crypto/cpu_aarch64_freebsd.c.o
+  [ 55%] Building C object CMakeFiles/crypto.dir/src/crypto/cpu_aarch64_fuchsia.c.o
+  [ 55%] Building C object CMakeFiles/crypto.dir/src/crypto/cpu_aarch64_linux.c.o
+  [ 55%] Building C object CMakeFiles/crypto.dir/src/crypto/cpu_aarch64_win.c.o
+  [ 55%] Building C object CMakeFiles/crypto.dir/src/crypto/cpu_arm.c.o
+  [ 55%] Building C object CMakeFiles/crypto.dir/src/crypto/cpu_arm_linux.c.o
+  [ 56%] Building C object CMakeFiles/crypto.dir/src/crypto/cpu_arm_freebsd.c.o
+  [ 56%] Building C object CMakeFiles/crypto.dir/src/crypto/cpu_intel.c.o
+  [ 56%] Building C object CMakeFiles/crypto.dir/src/crypto/curve25519/curve25519.c.o
+  [ 56%] Building C object CMakeFiles/crypto.dir/src/crypto/crypto.c.o
+  [ 58%] Building C object CMakeFiles/crypto.dir/src/crypto/curve25519/spake25519.c.o
+  [ 58%] Building C object CMakeFiles/crypto.dir/src/crypto/des/des.c.o
+  [ 58%] Building C object CMakeFiles/crypto.dir/src/crypto/dh_extra/dh_asn1.c.o
+  [ 58%] Building C object CMakeFiles/crypto.dir/src/crypto/dh_extra/params.c.o
+  [ 58%] Building C object CMakeFiles/crypto.dir/src/crypto/dsa/dsa.c.o
+  [ 59%] Building C object CMakeFiles/crypto.dir/src/crypto/digest_extra/digest_extra.c.o
+  [ 59%] Building C object CMakeFiles/crypto.dir/src/crypto/dsa/dsa_asn1.c.o
+  [ 59%] Building C object CMakeFiles/crypto.dir/src/crypto/ec_extra/ec_asn1.c.o
+  [ 60%] Building C object CMakeFiles/crypto.dir/src/crypto/ec_extra/ec_derive.c.o
+  [ 60%] Building C object CMakeFiles/crypto.dir/src/crypto/ec_extra/hash_to_curve.c.o
+  [ 60%] Building C object CMakeFiles/crypto.dir/src/crypto/ecdh_extra/ecdh_extra.c.o
+  [ 60%] Building C object CMakeFiles/crypto.dir/src/crypto/ecdsa_extra/ecdsa_asn1.c.o
+  [ 61%] Building C object CMakeFiles/crypto.dir/src/crypto/engine/engine.c.o
+  [ 61%] Building C object CMakeFiles/crypto.dir/src/crypto/err/err.c.o
+  [ 61%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/evp.c.o
+  [ 61%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/evp_asn1.c.o
+  [ 62%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/evp_ctx.c.o
+  [ 62%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/p_dsa_asn1.c.o
+  [ 62%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/p_ec_asn1.c.o
+  [ 62%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/p_ec.c.o
+  [ 63%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/p_ed25519.c.o
+  [ 63%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/p_ed25519_asn1.c.o
+  [ 63%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/p_hkdf.c.o
+  [ 63%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/p_rsa.c.o
+  [ 65%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/p_rsa_asn1.c.o
+  [ 65%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/p_x25519.c.o
+  [ 65%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/p_x25519_asn1.c.o
+  [ 65%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/pbkdf.c.o
+  [ 65%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/print.c.o
+  [ 66%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/scrypt.c.o
+  [ 66%] Building C object CMakeFiles/crypto.dir/src/crypto/ex_data.c.o
+  [ 66%] Building C object CMakeFiles/crypto.dir/src/crypto/evp/sign.c.o
+  [ 66%] Building C object CMakeFiles/crypto.dir/src/crypto/fipsmodule/bcm.c.o
+  [ 67%] Building C object CMakeFiles/crypto.dir/src/crypto/fipsmodule/fips_shared_support.c.o
+  [ 67%] Building C object CMakeFiles/crypto.dir/src/crypto/hrss/hrss.c.o
+  [ 67%] Building C object CMakeFiles/crypto.dir/src/crypto/hpke/hpke.c.o
+  [ 67%] Building C object CMakeFiles/crypto.dir/src/crypto/kyber/keccak.c.o
+  [ 68%] Building C object CMakeFiles/crypto.dir/src/crypto/kyber/kyber.c.o
+  [ 68%] Building C object CMakeFiles/crypto.dir/src/crypto/lhash/lhash.c.o
+  [ 68%] Building C object CMakeFiles/crypto.dir/src/crypto/mem.c.o
+  [ 69%] Building C object CMakeFiles/crypto.dir/src/crypto/obj/obj_xref.c.o
+  [ 69%] Building C object CMakeFiles/crypto.dir/src/crypto/obj/obj.c.o
+  [ 69%] Building C object CMakeFiles/crypto.dir/src/crypto/pem/pem_all.c.o
+  [ 69%] Building C object CMakeFiles/crypto.dir/src/crypto/pem/pem_info.c.o
+  [ 69%] Building C object CMakeFiles/crypto.dir/src/crypto/pem/pem_lib.c.o
+  [ 70%] Building C object CMakeFiles/crypto.dir/src/crypto/pem/pem_oth.c.o
+  [ 70%] Building C object CMakeFiles/crypto.dir/src/crypto/pem/pem_pk8.c.o
+  [ 70%] Building C object CMakeFiles/crypto.dir/src/crypto/pem/pem_pkey.c.o
+  [ 72%] Building C object CMakeFiles/crypto.dir/src/crypto/pem/pem_xaux.c.o
+  [ 72%] Building C object CMakeFiles/crypto.dir/src/crypto/pem/pem_x509.c.o
+  [ 72%] Building C object CMakeFiles/crypto.dir/src/crypto/pkcs8/p5_pbev2.c.o
+  [ 72%] Building C object CMakeFiles/crypto.dir/src/crypto/pkcs7/pkcs7.c.o
+  [ 72%] Building C object CMakeFiles/crypto.dir/src/crypto/pkcs7/pkcs7_x509.c.o
+  [ 72%] Building C object CMakeFiles/crypto.dir/src/crypto/pkcs8/pkcs8.c.o
+  [ 73%] Building C object CMakeFiles/crypto.dir/src/crypto/pkcs8/pkcs8_x509.c.o
+  [ 73%] Building C object CMakeFiles/crypto.dir/src/crypto/poly1305/poly1305.c.o
+  [ 73%] Building C object CMakeFiles/crypto.dir/src/crypto/poly1305/poly1305_vec.c.o
+  [ 73%] Building C object CMakeFiles/crypto.dir/src/crypto/poly1305/poly1305_arm.c.o
+  [ 74%] Building C object CMakeFiles/crypto.dir/src/crypto/pool/pool.c.o
+  [ 74%] Building C object CMakeFiles/crypto.dir/src/crypto/rand_extra/deterministic.c.o
+  [ 74%] Building C object CMakeFiles/crypto.dir/src/crypto/rand_extra/forkunsafe.c.o
+  [ 74%] Building C object CMakeFiles/crypto.dir/src/crypto/rand_extra/fuchsia.c.o
+  [ 75%] Building C object CMakeFiles/crypto.dir/src/crypto/rand_extra/passive.c.o
+  [ 75%] Building C object CMakeFiles/crypto.dir/src/crypto/rand_extra/rand_extra.c.o
+  [ 75%] Building C object CMakeFiles/crypto.dir/src/crypto/rand_extra/windows.c.o
+  [ 75%] Building C object CMakeFiles/crypto.dir/src/crypto/rc4/rc4.c.o
+  [ 76%] Building C object CMakeFiles/crypto.dir/src/crypto/refcount_c11.c.o
+  [ 76%] Building C object CMakeFiles/crypto.dir/src/crypto/refcount_lock.c.o
+  [ 76%] Building C object CMakeFiles/crypto.dir/src/crypto/rsa_extra/rsa_asn1.c.o
+  [ 76%] Building C object CMakeFiles/crypto.dir/src/crypto/rsa_extra/rsa_crypt.c.o
+  [ 77%] Building C object CMakeFiles/crypto.dir/src/crypto/rsa_extra/rsa_print.c.o
+  [ 77%] Building C object CMakeFiles/crypto.dir/src/crypto/siphash/siphash.c.o
+  [ 77%] Building C object CMakeFiles/crypto.dir/src/crypto/stack/stack.c.o
+  [ 77%] Building C object CMakeFiles/crypto.dir/src/crypto/thread.c.o
+  [ 79%] Building C object CMakeFiles/crypto.dir/src/crypto/thread_none.c.o
+  [ 79%] Building C object CMakeFiles/crypto.dir/src/crypto/thread_pthread.c.o
+  [ 79%] Building C object CMakeFiles/crypto.dir/src/crypto/thread_win.c.o
+  [ 79%] Building C object CMakeFiles/crypto.dir/src/crypto/trust_token/pmbtoken.c.o
+  [ 80%] Building C object CMakeFiles/crypto.dir/src/crypto/trust_token/trust_token.c.o
+  [ 80%] Building C object CMakeFiles/crypto.dir/src/crypto/trust_token/voprf.c.o
+  [ 80%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/a_digest.c.o
+  [ 80%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/a_sign.c.o
+  [ 80%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/a_verify.c.o
+  [ 81%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/algorithm.c.o
+  [ 81%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/asn1_gen.c.o
+  [ 81%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/by_dir.c.o
+  [ 81%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/by_file.c.o
+  [ 82%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/i2d_pr.c.o
+  [ 82%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/name_print.c.o
+  [ 82%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/policy.c.o
+  [ 82%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/rsa_pss.c.o
+  [ 83%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/t_crl.c.o
+  [ 83%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/t_req.c.o
+  [ 83%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/t_x509a.c.o
+  [ 83%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/t_x509.c.o
+  [ 84%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_att.c.o
+  [ 84%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509.c.o
+  [ 84%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_cmp.c.o
+  [ 84%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_d2.c.o
+  [ 86%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_def.c.o
+  [ 86%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_ext.c.o
+  [ 86%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_lu.c.o
+  [ 86%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_obj.c.o
+  [ 87%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_req.c.o
+  [ 87%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_set.c.o
+  [ 87%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_trs.c.o
+  [ 87%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_txt.c.o
+  [ 87%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_vfy.c.o
+  [ 88%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_v3.c.o
+  [ 88%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509_vpm.c.o
+  [ 88%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509cset.c.o
+  [ 88%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509name.c.o
+  [ 89%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509rset.c.o
+  [ 89%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x509spki.c.o
+  [ 89%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_algor.c.o
+  [ 89%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_all.c.o
+  [ 90%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_attrib.c.o
+  [ 90%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_crl.c.o
+  [ 90%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_exten.c.o
+  [ 90%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_info.c.o
+  [ 91%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_name.c.o
+  [ 91%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_pkey.c.o
+  [ 91%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_pubkey.c.o
+  [ 91%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_req.c.o
+  [ 93%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_sig.c.o
+  [ 93%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_val.c.o
+  [ 93%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_spki.c.o
+  [ 93%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_x509.c.o
+  [ 94%] Building C object CMakeFiles/crypto.dir/src/crypto/x509/x_x509a.c.o
+  [ 94%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_akey.c.o
+  [ 94%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_akeya.c.o
+  [ 94%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_alt.c.o
+  [ 95%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_bcons.c.o
+  [ 95%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_bitst.c.o
+  [ 95%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_conf.c.o
+  [ 95%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_cpols.c.o
+  [ 95%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_crld.c.o
+  [ 96%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_enum.c.o
+  [ 96%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_extku.c.o
+  [ 96%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_genn.c.o
+  [ 96%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_ia5.c.o
+  [ 97%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_info.c.o
+  [ 97%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_int.c.o
+  [ 97%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_lib.c.o
+  [ 97%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_ncons.c.o
+  [ 98%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_ocsp.c.o
+  [ 98%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_pcons.c.o
+  [ 98%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_pmaps.c.o
+  [ 98%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_prn.c.o
+  [100%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_purp.c.o
+  [100%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_skey.c.o
+  [100%] Building C object CMakeFiles/crypto.dir/src/crypto/x509v3/v3_utl.c.o
+  [100%] Linking C static library libcrypto.a
+  [100%] Built target crypto
+  cargo:root=/home/hatch/workspace/vray-revert/build1962/third_party/aether/aether/target/aarch64-linux-android/release/build/boring-sys/1f978684d6fbaf65/out
+  cargo:rustc-link-search=native=/home/hatch/workspace/vray-revert/build1962/third_party/aether/aether/target/aarch64-linux-android/release/build/boring-sys/1f978684d6fbaf65/out/build/lib
+  cargo:rustc-link-search=native=/home/hatch/workspace/vray-revert/build1962/third_party/aether/aether/target/aarch64-linux-android/release/build/boring-sys/1f978684d6fbaf65/out/build/crypto
+  cargo:rustc-link-search=native=/home/hatch/workspace/vray-revert/build1962/third_party/aether/aether/target/aarch64-linux-android/release/build/boring-sys/1f978684d6fbaf65/out/build/ssl
+  cargo:rustc-link-search=native=/home/hatch/workspace/vray-revert/build1962/third_party/aether/aether/target/aarch64-linux-android/release/build/boring-sys/1f978684d6fbaf65/out/build/
+  cargo:rustc-link-lib=stdc++
+  cargo:rustc-link-lib=static=crypto
+  cargo:rustc-link-lib=static=ssl
+
+  --- stderr
+  hint: Using 'master' as the name for the initial branch. This default branch name
+  hint: is subject to change. To configure the initial branch name to use in all
+  hint: of your new repositories, which will suppress this warning, call:
+  hint: 
+  hint: 	git config --global init.defaultBranch <name>
+  hint: 
+  hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+  hint: 'development'. The just-created branch can be renamed via this command:
+  hint: 
+  hint: 	git branch -m <name>
+
+  android arch=aarch64 add ANDROID_ABI=arm64-v8a
+  android toolchain=/home/hatch/workspace/vray-revert/toolchain/ndk/android-ndk-r27c/build/cmake/android.toolchain.cmake
+  running: cd "/home/hatch/workspace/vray-revert/build1962/third_party/aether/aether/target/aarch64-linux-android/release/build/boring-sys/1f978684d6fbaf65/out/build" && CMAKE_BUILD_PARALLEL_LEVEL="4" CMAKE_PREFIX_PATH="" LC_ALL="C" "cmake" "/home/hatch/workspace/vray-revert/build1962/third_party/aether/aether/target/aarch64-linux-android/release/build/boring-sys/1f978684d6fbaf65/out/boringssl" "-B" "/home/hatch/workspace/vray-revert/build1962/third_party/aether/aether/target/aarch64-linux-android/release/build/boring-sys/1f978684d6fbaf65/out/build" "-DCMAKE_CROSSCOMPILING=true" "-DCMAKE_C_COMPILER_TARGET=aarch64-linux-android" "-DCMAKE_CXX_COMPILER_TARGET=aarch64-linux-android" "-DCMAKE_ASM_COMPILER_TARGET=aarch64-linux-android" "-DCMAKE_C_COMPILER=/home/hatch/workspace/vray-revert/toolchain/ndk/android-ndk-r27c/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android24-clang" "-DCMAKE_CXX_COMPILER=/home/hatch/workspace/vray-revert/toolchain/ndk/android-ndk-r27c/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android24-clang++" "-DANDROID_ABI=arm64-v8a" "-DCMAKE_TOOLCHAIN_FILE=/home/hatch/workspace/vray-revert/toolchain/ndk/android-ndk-r27c/build/cmake/android.toolchain.cmake" "-DANDROID_NATIVE_API_LEVEL=21" "-DANDROID_STL=c++_shared" "-DCMAKE_INSTALL_PREFIX=/home/hatch/workspace/vray-revert/build1962/third_party/aether/aether/target/aarch64-linux-android/release/build/boring-sys/1f978684d6fbaf65/out" "-DCMAKE_C_FLAGS= -w" "-DCMAKE_CXX_FLAGS= -w" "-DCMAKE_ASM_FLAGS= -w" "-DCMAKE_BUILD_TYPE=Release"
+  running: cd "/home/hatch/workspace/vray-revert/build1962/third_party/aether/aether/target/aarch64-linux-android/release/build/boring-sys/1f978684d6fbaf65/out/build" && CMAKE_BUILD_PARALLEL_LEVEL="4" LC_ALL="C" MAKEFLAGS="-j --jobserver-fds=3,5 --jobserver-auth=3,5" "cmake" "--build" "/home/hatch/workspace/vray-revert/build1962/third_party/aether/aether/target/aarch64-linux-android/release/build/boring-sys/1f978684d6fbaf65/out/build" "--target" "ssl" "--config" "Release"
+  gmake: warning: -j4 forced in submake: resetting jobserver mode.
+  running: cd "/home/hatch/workspace/vray-revert/build1962/third_party/aether/aether/target/aarch64-linux-android/release/build/boring-sys/1f978684d6fbaf65/out/build" && CMAKE_BUILD_PARALLEL_LEVEL="4" CMAKE_PREFIX_PATH="" LC_ALL="C" "cmake" "/home/hatch/workspace/vray-revert/build1962/third_party/aether/aether/target/aarch64-linux-android/release/build/boring-sys/1f978684d6fbaf65/out/boringssl" "-B" "/home/hatch/workspace/vray-revert/build1962/third_party/aether/aether/target/aarch64-linux-android/release/build/boring-sys/1f978684d6fbaf65/out/build" "-DCMAKE_CROSSCOMPILING=true" "-DCMAKE_C_COMPILER_TARGET=aarch64-linux-android" "-DCMAKE_CXX_COMPILER_TARGET=aarch64-linux-android" "-DCMAKE_ASM_COMPILER_TARGET=aarch64-linux-android" "-DCMAKE_C_COMPILER=/home/hatch/workspace/vray-revert/toolchain/ndk/android-ndk-r27c/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android24-clang" "-DCMAKE_CXX_COMPILER=/home/hatch/workspace/vray-revert/toolchain/ndk/android-ndk-r27c/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android24-clang++" "-DANDROID_ABI=arm64-v8a" "-DCMAKE_TOOLCHAIN_FILE=/home/hatch/workspace/vray-revert/toolchain/ndk/android-ndk-r27c/build/cmake/android.toolchain.cmake" "-DANDROID_NATIVE_API_LEVEL=21" "-DANDROID_STL=c++_shared" "-DCMAKE_INSTALL_PREFIX=/home/hatch/workspace/vray-revert/build1962/third_party/aether/aether/target/aarch64-linux-android/release/build/boring-sys/1f978684d6fbaf65/out" "-DCMAKE_C_FLAGS= -w" "-DCMAKE_CXX_FLAGS= -w" "-DCMAKE_ASM_FLAGS= -w" "-DCMAKE_BUILD_TYPE=Release"
+  You have changed variables that require your cache to be deleted.
+  Configure will be re-run and you may have to reset some variables.
+  The following variables have changed:
+  CMAKE_C_COMPILER= /home/hatch/workspace/vray-revert/toolchain/ndk/android-ndk-r27c/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android24-clang
+  CMAKE_CXX_COMPILER= /home/hatch/workspace/vray-revert/toolchain/ndk/android-ndk-r27c/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android24-clang++
+
+  running: cd "/home/hatch/workspace/vray-revert/build1962/third_party/aether/aether/target/aarch64-linux-android/release/build/boring-sys/1f978684d6fbaf65/out/build" && CMAKE_BUILD_PARALLEL_LEVEL="4" LC_ALL="C" MAKEFLAGS="-j --jobserver-fds=3,5 --jobserver-auth=3,5" "cmake" "--build" "/home/hatch/workspace/vray-revert/build1962/third_party/aether/aether/target/aarch64-linux-android/release/build/boring-sys/1f978684d6fbaf65/out/build" "--target" "crypto" "--config" "Release"
+  gmake: warning: -j4 forced in submake: resetting jobserver mode.
+
+  thread 'main' (2766) panicked at /home/hatch/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bindgen-0.72.1/lib.rs:616:27:
+  Unable to find libclang: "couldn't find any valid shared libraries matching: ['libclang.so', 'libclang-*.so', 'libclang.so.*', 'libclang-*.so.*'], set the `LIBCLANG_PATH` environment variable to a path where one of these files can be found (invalid: [])"
+  note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+warning: build failed, waiting for other jobs to finish...
+warning: `qlog` (lib) generated 2 warnings

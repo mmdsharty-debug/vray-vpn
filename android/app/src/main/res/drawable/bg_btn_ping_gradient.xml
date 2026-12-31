@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gradient for the primary Ping action (owner 2026-11-09):
+     brand-orange glass run #FF6D00 → #E65100 → #D84315 with a
+     translucent white rim. Corner radius is now 16dp (was the
+     99dp pill) so the action matches the card/track radius
+     family and sits closer to BusyBorderDrawable's 13dp
+     highlight path; the busy animation itself is unchanged.
+     The Update action no longer uses this drawable (see
+     bg_btn_update_glass); Advanced's split button still does
+     until section 5. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false">
+        <shape android:shape="rectangle">
+            <corners android:radius="16dp" />
+            <gradient android:type="linear" android:angle="315"
+                android:startColor="#D84315" android:centerColor="#C93E12" android:endColor="#B0350C" />
+        </shape>
+    </item>
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="16dp" />
+            <gradient android:type="linear" android:angle="315"
+                android:startColor="#E65100" android:centerColor="#D84315" android:endColor="#BF360C" />
+            <stroke android:width="1dp" android:color="#59FFFFFF" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="16dp" />
+            <gradient android:type="linear" android:angle="315"
+                android:startColor="#FF6D00" android:centerColor="#E65100" android:endColor="#D84315" />
+            <stroke android:width="1dp" android:color="#59FFFFFF" />
+        </shape>
+    </item>
+</selector>

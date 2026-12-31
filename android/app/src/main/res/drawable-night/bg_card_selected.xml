@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <!-- Selected night card: plum-700 glass under the unchanged
+         2dp brand-orange selection stroke. -->
+    <corners android:radius="20dp" />
+    <gradient android:type="linear" android:angle="270" android:startColor="#F23D0F2E" android:centerColor="#E6571740" android:endColor="#D83D0F2E" />
+    <stroke android:width="2dp" android:color="#FF6D00" />
+</shape>

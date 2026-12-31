@@ -1,0 +1,32 @@
+Aether component — third-party notice
+=====================================
+
+Component:        Aether (user-space Cloudflare WARP / MASQUE client)
+Upstream:         CluvexStudio/Aether
+Pinned release:   v1.5.0
+Pinned commit:    recorded at build time in
+                  assets/aether/AETHER_COMMIT.txt by tools/build-aether.sh
+                  (this APK must not ship WARP unless that file is present
+                  and matches the binary that was built)
+Licence:          GNU Affero General Public License, version 3 (AGPL-3.0)
+Official text:    https://www.gnu.org/licenses/agpl-3.0.txt
+
+VrayVPN modification, 2026-12-13
+The patched MASQUE client reads an optional AETHER_MASQUE_SNI DNS name
+for HTTP/2 and HTTP/3. The upstream server name remains the default.
+Certificate pinning and HTTP authority are unchanged.
+
+Corresponding source in the distributed source/update package
+  tools/aether-v1.5.0.tar.gz     upstream source including quiche
+  tools/aether-masque-sni.patch  the changes to that source
+  tools/build-aether.sh          applies the patch and builds both ABIs
+  tools/build-aether-toolchain.txt
+Upstream revision
+  https://github.com/CluvexStudio/Aether/tree/66a798b7771d5ffbb28fc858bffc99fb67295baf
+
+Aether runs as a separate process reached over a local SOCKS5 socket.
+The modified Aether component is distributed under AGPL-3.0. See
+LICENSE-AGPL-3.0.txt in this directory. Redistributors should make the
+corresponding source and build instructions available with the binary.
+This notice applies to Aether and does not change the application's
+existing license.

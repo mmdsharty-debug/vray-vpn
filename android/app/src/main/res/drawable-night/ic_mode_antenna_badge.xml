@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Frosted icon badge (night): muted dark warm bronze glass with soft dark
+     shadow and warm rim so the badge stands out gently without glare. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Soft dark drop shadow (3 layers) -->
+    <item android:left="0dp" android:top="2dp" android:right="0dp" android:bottom="0dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="270"
+                android:startColor="#00000000"
+                android:endColor="#1A000000" />
+            <corners android:radius="13dp" />
+        </shape>
+    </item>
+    <item android:left="1dp" android:top="2dp" android:right="1dp" android:bottom="1dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="270"
+                android:startColor="#08000000"
+                android:endColor="#29000000" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+    <item android:left="1dp" android:top="1dp" android:right="1dp" android:bottom="2dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="270"
+                android:startColor="#10000000"
+                android:endColor="#38000000" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+
+    <!-- Muted frosted bronze-amber square fill -->
+    <item android:left="2dp" android:top="0dp" android:right="2dp" android:bottom="4dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="315"
+                android:centerX="0.48"
+                android:startColor="#45FFE0C8"
+                android:centerColor="#30D99B72"
+                android:endColor="#268A4A28" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+
+    <!-- Subtle inner sheen and highlight bevel -->
+    <item android:left="3dp" android:top="1dp" android:right="3dp" android:bottom="5dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="270"
+                android:centerY="0.42"
+                android:startColor="#26FFF0E0"
+                android:centerColor="#00FFF0E0"
+                android:endColor="#00000000" />
+            <corners android:radius="11dp" />
+            <stroke android:width="1dp" android:color="#33FFE8D6" />
+        </shape>
+    </item>
+
+    <!-- Outer warm rim -->
+    <item android:left="2dp" android:top="0dp" android:right="2dp" android:bottom="4dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="12dp" />
+            <stroke android:width="1dp" android:color="#59FFD2B0" />
+        </shape>
+    </item>
+
+    <!-- Icon centred inside the 2/0/2/4dp square (6dp padding on all sides) -->
+    <item
+        android:drawable="@drawable/ic_mode_antenna"
+        android:left="8dp"
+        android:top="6dp"
+        android:right="8dp"
+        android:bottom="10dp" />
+</layer-list>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Secondary glass action (Update servers, day): frosted white
+     glass over the cream root, hairline peach edge, orange rim
+     only while pressed. Text uses @color/ink from the layout. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false">
+        <shape android:shape="rectangle">
+            <corners android:radius="16dp" />
+            <solid android:color="#F1E0CE" />
+            <stroke android:width="1dp" android:color="#E3C6AB" />
+        </shape>
+    </item>
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="16dp" />
+            <gradient android:type="linear" android:angle="270" android:startColor="#FBE9D6" android:centerColor="#F6DFC6" android:endColor="#EFD2B8" />
+            <stroke android:width="1dp" android:color="#FF8A3C" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="16dp" />
+            <gradient android:type="linear" android:angle="270" android:startColor="#F9FFFFFF" android:centerColor="#F2FFFFFF" android:endColor="#EAFFF0E2" />
+            <stroke android:width="1dp" android:color="#CCFFD9BE" />
+        </shape>
+    </item>
+</selector>

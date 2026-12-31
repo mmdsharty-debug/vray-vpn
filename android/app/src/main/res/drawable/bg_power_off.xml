@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Power button, disconnected. Redesign: two-layer look — the
+     soft radial disc plus a thin inner ring, so the button reads
+     as a modern "ringed" control instead of a flat disc. Same
+     disc gradient and outer stroke as before; MainActivity still
+     swaps this in/out with bg_power_on on every state change. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item>
+        <shape android:shape="oval">
+            <gradient android:type="radial" android:gradientRadius="80dp"
+                android:startColor="#FFFFFF" android:centerColor="#FFFBF4" android:endColor="#FFE7D2" />
+            <stroke android:width="2dp" android:color="#FFFFFF" />
+        </shape>
+    </item>
+
+    <item
+        android:top="5dp"
+        android:bottom="5dp"
+        android:left="5dp"
+        android:right="5dp">
+        <shape android:shape="oval">
+            <solid android:color="#00000000" />
+            <stroke android:width="1.5dp" android:color="#66FF8A3C" />
+        </shape>
+    </item>
+
+    <!-- Soft specular highlight: the glass gloss on the disc. -->
+    <item
+        android:top="16dp"
+        android:left="22dp"
+        android:right="64dp"
+        android:bottom="64dp">
+        <shape android:shape="oval">
+            <gradient android:type="radial" android:gradientRadius="48dp" android:startColor="#4DFFFFFF" android:centerColor="#1AFFFFFF" android:endColor="#00FFFFFF" />
+        </shape>
+    </item>
+</layer-list>

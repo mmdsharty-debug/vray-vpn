@@ -1,0 +1,6 @@
+aether_tag=v1.5.0
+aether_commit=66a798b7771d5ffbb28fc858bffc99fb67295baf
+android_api=24
+rustc 1.100.1 (20ddd0171 2026-11-25)
+cargo 1.100.1 (3acc79c0c 2026-11-05)
+Android (12470979, +pgo, +bolt, +lto, +mlgo, based on r522817c) clang version 18.0.3 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)
